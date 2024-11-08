@@ -7,7 +7,6 @@ import {
   MenuOutlined,
 } from "@ant-design/icons";
 import { Menu, Dropdown } from "antd";
-import { DownOutlined } from "@ant-design/icons";
 import { useNavigate } from "react-router-dom";
 
 function Header() {
@@ -84,16 +83,16 @@ function Header() {
           />
         </div>
 
-        <div className="md:inline hidden">
+        <div className="md:inline hidden pt-2">
           <div className="countdown">
             <div className="countdown-item">
               <span> {countdown.days}</span> <p>Days</p>
             </div>
-            <h1>:</h1>
+            <h2 className="mb-5">:</h2>
             <div className="countdown-item">
               <span> {countdown.hours}</span> <p>Hours</p>
             </div>
-            <h1>:</h1>
+            <h2 className="mb-5">:</h2>
             <div className="countdown-item">
               <span>{countdown.minutes}</span>
               <p>Minutes</p>

@@ -10,11 +10,11 @@ const CoursePageSignUpForm = () => {
   return (
     <div className="CoursePageSignUpForm secPad softBg">
       <div className="flex flex-col gap-5 p-5 bg-white rounded-lg w-full  md:max-w-[70%] mx-auto text-center">
-        <h1>Register for Webinar</h1>
-        <p>
+        <h3>Register for Webinar</h3>
+        <h3>
           Secure Your Spot for Just{" "}
           <span className=" text-blue-500">₹199/-</span>
-        </p>
+        </h3>
 
         <div>
           <Form

@@ -48,7 +48,7 @@ li {
   font-size: 24px;
   font-weight: bold;
   background-color: #ffd05a;
-  padding: 0.2rem;
+  padding: 0 0.5rem;
   border-radius: 8px;
 }
 
@@ -80,7 +80,7 @@ li {
 }
 
 .clientLogo {
-  margin-right: 2rem;
+  margin-right: 6rem;
   height: 2rem;
 }
 

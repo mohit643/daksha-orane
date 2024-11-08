@@ -13,11 +13,16 @@ import { FaRegUserCircle } from "react-icons/fa";
 
 const HomeSec8 = () => {
   return (
-    <div className="secPad" style={{ backgroundColor: "black", padding: 10 }}>
+    <div className="secPad" style={{ backgroundColor: "black" }}>
       <div>
         <div>
           <h2
-            style={{ color: "white", marginBottom: 0 }}
+            style={{
+              color: "white",
+              marginBottom: 0,
+              padding: "0 4rem",
+              marginBottom: "3rem",
+            }}
             className="text-center"
           >
             We guide you every step of the way, from learning to landing your
@@ -34,17 +39,13 @@ const HomeSec8 = () => {
           iconStyle={{ background: "white", color: "black" }}
           icon={<FaRegUserCircle size={100} />}
         >
-          {/* <h3 className="vertical-timeline-element-title">Creative Director</h3> */}
           <img
-            src={noteIMG} // Replace with your image path or URL
+            className="mx-auto mb-3"
+            src={noteIMG}
             alt="Creative Director"
             style={{ width: "10%", borderRadius: "8px" }}
           />
-          {/* <h4 className="vertical-timeline-element-subtitle">Miami, FL</h4> */}
-          <p>
-            Creative Direction, User Experience, Visual Design, Project
-            Management, Team Leading
-          </p>
+          <h3 className="text-center">Register For Webinar</h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
@@ -55,14 +56,12 @@ const HomeSec8 = () => {
           icon={<FaRegUserCircle />}
         >
           <img
-            src={mentorshipIMG} // Replace with your image path or URL
+            className="mx-auto mb-3"
+            src={mentorshipIMG}
             alt="Creative Director"
             style={{ width: "10%", borderRadius: "8px" }}
           />
-          <p>
-            Creative Direction, User Experience, Visual Design, Project
-            Management, Team Leading
-          </p>
+          <h3 className="text-center">Choose the course that speaks to you</h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
@@ -73,16 +72,13 @@ const HomeSec8 = () => {
           icon={<FaRegUserCircle />}
         >
           <img
-            src={curriculumIMG} // Replace with your image path or URL
+            className="mx-auto mb-3"
+            src={curriculumIMG}
             alt="Creative Director"
             style={{ width: "10%", borderRadius: "8px" }}
           />
-          <p>
-            Creative Direction, User Experience, Visual Design, Project
-            Management, Team Leading
-          </p>
+          <h3 className="text-center">Attend Weekly Classes</h3>
         </VerticalTimelineElement>
-        {/* Add more timeline elements here */}
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
           contentStyle={{ background: "white", color: "black" }}
@@ -91,17 +87,13 @@ const HomeSec8 = () => {
           iconStyle={{ background: "white", color: "black" }}
           icon={<FaRegUserCircle size={100} />}
         >
-          {/* <h3 className="vertical-timeline-element-title">Creative Director</h3> */}
           <img
-            src={scheduleIMG} // Replace with your image path or URL
+            className="mx-auto mb-3"
+            src={scheduleIMG}
             alt="Creative Director"
             style={{ width: "10%", borderRadius: "8px" }}
           />
-          {/* <h4 className="vertical-timeline-element-subtitle">Miami, FL</h4> */}
-          <p>
-            Creative Direction, User Experience, Visual Design, Project
-            Management, Team Leading
-          </p>
+          <h3 className="text-center">Network with industry experts</h3>
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
@@ -112,14 +104,14 @@ const HomeSec8 = () => {
           icon={<FaRegUserCircle />}
         >
           <img
-            src={performanceIMG} // Replace with your image path or URL
+            className="mx-auto mb-3"
+            src={performanceIMG}
             alt="Creative Director"
             style={{ width: "10%", borderRadius: "8px" }}
           />
-          <p>
-            Creative Direction, User Experience, Visual Design, Project
-            Management, Team Leading
-          </p>
+          <h3 className="text-center">
+            Gain the experience to take your career to the next level
+          </h3>
         </VerticalTimelineElement>
       </VerticalTimeline>
     </div>

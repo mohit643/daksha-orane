@@ -4,41 +4,33 @@ import Marquee from "react-fast-marquee";
 const ClientsLogos = () => {
   const logos = [];
 
-  for (let i = 76; i <= 93; i++) {
-    logos.push(require(`./../Image/clientLogos/image ${i}.png`));
-  }
-  for (let i = 101; i <= 148; i++) {
+  for (let i = 76; i <= 86; i++) {
     logos.push(require(`./../Image/clientLogos/image ${i}.png`));
   }
 
   const midIndex = Math.ceil(logos.length / 2);
   const logosFirstHalf = logos.slice(0, midIndex);
-  const logosSecondHalf = logos.slice(midIndex);
 
   return (
     <div className="homeSection2 secPad">
       <div className="flex flex-col text-center">
-        <h2>
-          Our Esteemed Industry Partners – Collaborating with Leading
-          Organizations
-        </h2>
+        <h2>Our Esteemed Industry Partners</h2>
         <h3>
-          Opening doors to internships, placements, and hands-on experience with
-          industry leaders.
+          Opening Doors to Internships, Placements, and Real-World Experience.
         </h3>
       </div>
       <div className="homeSection2_marquee">
-        <Marquee direction="right" gradient={false} speed={40}>
+        <Marquee direction="right" gradient={false} speed={100}>
           {logosFirstHalf.map((logo, index) => (
             <img
-              className="clientLogo"
+              className="clientLogo mr-10"
               key={index}
               src={logo}
               alt={`logo ${index + 76}`}
             />
           ))}
         </Marquee>
-        <Marquee direction="left" gradient={false} speed={40}>
+        {/* <Marquee direction="left" gradient={false} speed={40}>
           {logosSecondHalf.map((logo, index) => (
             <img
               className="clientLogo"
@@ -47,7 +39,7 @@ const ClientsLogos = () => {
               alt={`logo ${index + midIndex}`}
             />
           ))}
-        </Marquee>
+        </Marquee> */}
       </div>
     </div>
   );

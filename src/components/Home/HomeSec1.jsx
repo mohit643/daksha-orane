@@ -1,6 +1,6 @@
 import {
   CalendarOutlined,
-  CheckCircleOutlined,
+  CheckCircleFilled,
   ClockCircleOutlined,
 } from "@ant-design/icons";
 import React from "react";
@@ -10,7 +10,7 @@ import { Button } from "antd";
 
 const HomeSec1 = () => {
   return (
-    <div className="secPad relative flex md:flex-row flex-col gap-5 bg-black mt-16 md:pt-[7rem]  text-white items-center">
+    <div className="secPad relative flex md:flex-row flex-col gap-5 bg-black mt-16 md:pt-[5rem]  text-white items-center">
       <img src={bgImg} className="absolute top-0 left-0  z-0" alt="" />
 
       <div className="homeSec1_left flex flex-col gap-10 relative z-10  flex-1">
@@ -23,30 +23,31 @@ const HomeSec1 = () => {
           <h3>Topics Covered:</h3>
           <div>
             <p className="flex items-center">
-              <CheckCircleOutlined className="mr-2 text-green-500" />
+              <CheckCircleFilled className="mr-2 text-white" />
               Understanding the SAP job market and opportunities.
             </p>
             <p className="flex items-center">
-              <CheckCircleOutlined className="mr-2 text-green-500" />
+              <CheckCircleFilled className="mr-2 text-white" />
               Overview of our training programs and how they prepare you for
               success.
             </p>
             <p className="flex items-center">
-              <CheckCircleOutlined className="mr-2 text-green-500" />
+              <CheckCircleFilled className="mr-2 text-white" />
               Live Q&A with SAP-certified professionals.
             </p>
             <p className="flex items-center">
-              <CheckCircleOutlined className="mr-2 text-green-500" />
+              <CheckCircleFilled className="mr-2 text-white" />
               Bonus: Get exclusive access to a free career guide when you attend
               the webinar.
             </p>
           </div>
         </div>
-        <div className="flex gap-3 flex-wrap">
+        <div className="flex gap-3 justify-between">
           <div className="flex gap-3 items-center">
             <CalendarOutlined className="text-3xl" />
-            <h2 className="text-yellow-400">5 December'24</h2>
+            <h2 className="text-yellow-400">5 December 2024</h2>
           </div>
+          <h2 className="hidden md:inline">|</h2>
           <div className="flex gap-3 items-center">
             <ClockCircleOutlined className="text-3xl" />
             <h2 className="text-yellow-400">09:00 AM</h2>

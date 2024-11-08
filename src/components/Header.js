@@ -6,8 +6,12 @@ import {
   MenuFoldOutlined,
   MenuOutlined,
 } from "@ant-design/icons";
+import { Menu, Dropdown } from "antd";
+import { DownOutlined } from "@ant-design/icons";
+import { useNavigate } from "react-router-dom";
 
 function Header() {
+  const navigate = useNavigate();
   const [countdown, setCountdown] = useState({
     days: 0,
     hours: 0,
@@ -21,6 +25,23 @@ function Header() {
   const onClose = () => {
     setOpen(false);
   };
+
+  const solutions = (
+    <Menu>
+      <Menu.Item onClick={() => navigate("/fico")} key="1">
+        FICO
+      </Menu.Item>
+      <Menu.Item onClick={() => navigate("/vendor-portal")} key="2">
+        Vendor Management
+      </Menu.Item>
+      <Menu.Item onClick={() => navigate("/tax-tool")} key="3">
+        Tax Compliance
+      </Menu.Item>
+      <Menu.Item onClick={() => navigate("/e-signature")} key="4">
+        Digital Signature
+      </Menu.Item>
+    </Menu>
+  );
 
   useEffect(() => {
     const calculateCountdown = () => {
@@ -65,20 +86,19 @@ function Header() {
           </Button>
         </Space>
         <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
-          <ul className="flex flex-col gap-8 ">
-            <li>
-              <a href="/">Home</a>
-            </li>
-            <li>
-              <a href="/about-us">About Us</a>
-            </li>
-            <li>
-              <a href="/program">Program</a>
-            </li>
-            <li>
-              <a href="/contact">Contact</a>
-            </li>
-          </ul>
+          <div className="flex flex-col gap-8 ">
+            <p onClick={() => navigate("/")}>Home</p>
+
+            <p onClick={() => navigate("/about-us")}>About Us</p>
+            <Dropdown overlay={solutions}>
+              <Space>
+                <p onClick={(e) => e.preventDefault()}>Programs</p>
+                {/* <DownOutlined /> */}
+              </Space>
+            </Dropdown>
+
+            <p onClick={() => navigate("/contact")}>Contact</p>
+          </div>
         </Drawer>
 
         <div className="md:inline hidden">
@@ -100,20 +120,19 @@ function Header() {
 
         <div className="md:inline hidden ">
           <div className="flex items-center gap-4">
-            <ul className="flex flex-row gap-8 ">
-              <li>
-                <a href="/">Home</a>
-              </li>
-              <li>
-                <a href="/about-us">About Us</a>
-              </li>
-              <li>
-                <a href="/program">Program</a>
-              </li>
-              <li>
-                <a href="/contact">Contact</a>
-              </li>
-            </ul>
+            <div className="flex flex-row gap-8 ">
+              <p onClick={() => navigate("/")}>Home</p>
+
+              <p onClick={() => navigate("/about-us")}>About Us</p>
+              <Dropdown overlay={solutions}>
+                <Space>
+                  <p onClick={(e) => e.preventDefault()}>Programs</p>
+                  {/* <DownOutlined /> */}
+                </Space>
+              </Dropdown>
+
+              <p onClick={() => navigate("/contact")}>Contact</p>
+            </div>
 
             <Button className="md:inline hidden text-sm" type="primary">
               Register for Webinar →

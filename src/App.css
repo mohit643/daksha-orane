@@ -50,6 +50,12 @@ li {
   margin: 0px;
 }
 
+.ant-dropdown-menu-item {
+  width: 100%;
+  background-color: white;
+  padding: 0.5rem !important;
+}
+
 .homeSection2 {
   display: flex;
   flex-direction: column;

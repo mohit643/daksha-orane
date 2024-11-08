@@ -12,7 +12,8 @@ const HomeSec5 = () => {
             <div className="mb-3 rounded-full border border-gray-300 bg-white p-2 w-fit mx-auto">
               {data.icon}
             </div>
-            <p>{data.text}</p>
+            <p className="font-bold">{data?.title}</p>
+            <p className="span">{data.text}</p>
           </div>
         ))}
       </div>

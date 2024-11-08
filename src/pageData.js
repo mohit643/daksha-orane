@@ -1,5 +1,5 @@
 import { FaBriefcase, FaCalendarAlt } from "react-icons/fa";
-import { FaGraduationCap } from "react-icons/fa6";
+import { FaGraduationCap } from "react-icons/fa";
 import { GiTeacher } from "react-icons/gi";
 
 import mentor1 from "./Image/mentor1.png";
@@ -19,6 +19,8 @@ import course4 from "./Image/course4.png";
 import student1 from "./Image/testimonials/Pratiksha.jpg";
 import student2 from "./Image/testimonials/Jasmine_Kaur.png";
 import student3 from "./Image/testimonials/Vibhor Grover.jpg";
+import { HiOutlineBriefcase, HiOutlineUserGroup } from "react-icons/hi";
+import { PiGraduationCapDuotone } from "react-icons/pi";
 
 export const homeSec3Data = [
   {
@@ -60,17 +62,20 @@ export const homeSec3Data = [
 
 export const homeSec5Data = [
   {
-    icon: <FaGraduationCap className="  text-3xl mx-auto " />,
-    text: "Fresh Graduates looking to enter the high-growth SAP industry with in-demand skills.",
+    icon: <PiGraduationCapDuotone className="  text-3xl mx-auto " />,
+    title: "Fresh Graduates",
+    text: "Looking to enter the high-growth SAP industry with in-demand skills.",
   },
   {
-    icon: <FaBriefcase className="  text-3xl mx-auto " />,
-    text: "Working Professionals wanting to upskill and transition into SAP roles.",
+    icon: <HiOutlineBriefcase className="  text-3xl mx-auto " />,
+    title: "Working Professionals",
+    text: "Wanting to upskill and transition into SAP roles.",
   },
 
   {
-    icon: <GiTeacher className=" text-3xl mx-auto " />,
-    text: "Tech Enthusiasts eager to specialize in enterprise resource planning and human capital management solutions.",
+    icon: <HiOutlineUserGroup className=" text-3xl mx-auto " />,
+    title: "Tech Enthusiasts",
+    text: "Eager to specialize in enterprise resource planning and human capital management solutions.",
   },
 ];
 

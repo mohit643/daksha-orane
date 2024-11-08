@@ -7,7 +7,7 @@ const CoursePageCertification = ({ showCertificationData }) => {
         Showcase Your Proven Expertise with SAP Certification
       </h1>
       <div className=" flex flex-col md:flex-row gap-10 items-center">
-        <div className=" flex-1 softBg p-10">
+        <div className=" flex-1 softBg md:p-10 p-3 ">
           <p className="text-justify">{showCertificationData?.description}</p>
         </div>
         <div className="flex-1">

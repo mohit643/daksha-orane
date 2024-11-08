@@ -10,8 +10,8 @@ import { FaBookBookmark } from "react-icons/fa6";
 import CoursePageFeatuesSec from "../components/CoursesPage/CoursePageFeatuesSec";
 import CoursePageMeetTrainers from "../components/CoursesPage/CoursePageMeetTrainers";
 
-import mentor1 from "../Image/testimonials/Rohit Aggarwal.png";
-import mentor2 from "../Image/testimonials/Shivam_Panday.jpg";
+import mentor1 from "../Image/mentor1.png";
+import mentor2 from "../Image/mentor2.png";
 import CoursePageCertification from "../components/CoursesPage/CoursePageCertification";
 import CoursePageSignUpForm from "../components/CoursesPage/CoursePageSignUpForm";
 import ClientsLogos from "../components/ClientsLogos";

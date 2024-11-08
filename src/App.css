@@ -77,6 +77,10 @@ li {
 .HomeSec2 {
   background-color: #fffcef;
 }
+
+.ant-form-item {
+  margin-bottom: 0px !important;
+}
 .HomeSec3_right span {
   font-size: x-small !important;
 }

@@ -17,9 +17,16 @@ const ClientsLogos = () => {
 
   return (
     <div className="homeSection2 secPad">
-      <h1 className="text-center">
-        Upskill you Career & Work with brands like​
-      </h1>
+      <div className="flex flex-col text-center">
+        <h1>
+          Our Esteemed Industry Partners – Collaborating with Leading
+          Organizations
+        </h1>
+        <h2>
+          Opening doors to internships, placements, and hands-on experience with
+          industry leaders.
+        </h2>
+      </div>
       <div className="homeSection2_marquee">
         <Marquee direction="right" gradient={false} speed={40}>
           {logosFirstHalf.map((logo, index) => (

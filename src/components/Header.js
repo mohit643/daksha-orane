@@ -54,9 +54,9 @@ function Header() {
 
   return (
     <header>
-      <div className="px-5 py-2 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
+      <div className="px-5 py-2 md:px-16 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
         <div className="logo">
-          <img src={oraneImage} style={{ width: "5rem" }} alt="Daksha Logo" />
+          <img src={oraneImage} style={{ width: "7rem" }} alt="Daksha Logo" />
         </div>
 
         <Space className="md:hidden inline">

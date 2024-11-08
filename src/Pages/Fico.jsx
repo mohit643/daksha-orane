@@ -10,6 +10,13 @@ import { FaBookBookmark } from "react-icons/fa6";
 import CoursePageFeatuesSec from "../components/CoursesPage/CoursePageFeatuesSec";
 import CoursePageMeetTrainers from "../components/CoursesPage/CoursePageMeetTrainers";
 
+import mentor1 from "../Image/testimonials/Rohit Aggarwal.png";
+import mentor2 from "../Image/testimonials/Shivam_Panday.jpg";
+import CoursePageCertification from "../components/CoursesPage/CoursePageCertification";
+import CoursePageSignUpForm from "../components/CoursesPage/CoursePageSignUpForm";
+import ClientsLogos from "../components/ClientsLogos";
+import FAQ from "../components/FAQ";
+
 const Fico = () => {
   const CoursePageHeroSecData = {
     image: coursePage1,
@@ -67,24 +74,37 @@ const Fico = () => {
 
   const trainersData = [
     {
-      image: "https://randomuser.me/api/port",
-      title: "Hello there, I am Rahul Kumar.",
+      image: mentor1,
+      title: "Hello there, I am Rohit!",
       description:
         "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
     },
     {
-      image: "https://randomuser.me/api/port",
+      image: mentor2,
       title: "Hello there, I am Manish Kumar.",
       description:
         "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
     },
   ];
 
+  const showCertificationData = {
+    description:
+      "SAP training certifications are globally recognized and are a great way to validate your knowledge and experience for customers. Now is a great time to become a SAP certified professional—or update your existing certification. Choose from a variety of certifications related to FICO, including:",
+    certifications: [
+      "C TS4FI 2021 - SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 2021)",
+      "P S4FIN 2021 - SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Finance Experts (SAP S/4HANA 2021) ",
+    ],
+  };
+
   return (
     <div className="">
       <CoursePageHeroSec CoursePageHeroSecData={CoursePageHeroSecData} />
       <CoursePageFeatuesSec featuresData={featuresData} />
       <CoursePageMeetTrainers trainersData={trainersData} />
+      <CoursePageCertification showCertificationData={showCertificationData} />
+      <CoursePageSignUpForm />
+      <ClientsLogos />
+      <FAQ />
     </div>
   );
 };

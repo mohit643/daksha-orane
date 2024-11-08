@@ -6,8 +6,8 @@ const HomeSec4 = () => {
   return (
     <div className="HomeSec4 secPad">
       <div className="flex flex-col text-center">
-        <h1>What You Get</h1>
-        <h2>From Daksha Training</h2>
+        <h1>Our Promise</h1>
+        <h2>Empowering You for a Rewarding Career in SAP</h2>
       </div>
 
       <div className=" mt-5 grid md:grid-cols-2  grid-cols-1 gap-5">

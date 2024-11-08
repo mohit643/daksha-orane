@@ -8,8 +8,11 @@ const HomeSec5 = () => {
 
       <div className=" grid md:grid-cols-3 mt-5 gap-5  grid-cols-1">
         {homeSec5Data.map((data, index) => (
-          <div className="HomeSec5_points p-5  rounded-xl items-stretch text-center">
-            <p>{data}</p>
+          <div className="HomeSec5_points p-5 rounded-xl items-stretch text-center">
+            <div className="mb-3 rounded-full border border-gray-300 bg-white p-2 w-fit mx-auto">
+              {data.icon}
+            </div>
+            <p>{data.text}</p>
           </div>
         ))}
       </div>

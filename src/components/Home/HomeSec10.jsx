@@ -8,7 +8,7 @@ const HomeSec10 = () => {
       <div className="grid md:grid-cols-4 grid-cols-1 items-stretch gap-5 ">
         {homeSec10Data.map((mentor) => (
           <div className="border rounded-2xl ">
-            <img src={mentor.image} className="m-auto" alt="" />
+            <img src={mentor.image} className="m-auto aspect-square" alt="" />
             <div className="p-2">
               <h2>{mentor.name}</h2>
               <p className="span">{mentor.designation}</p>

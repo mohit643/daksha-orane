@@ -1,9 +1,11 @@
 import { FaBriefcase, FaCalendarAlt } from "react-icons/fa";
 import { FaGraduationCap } from "react-icons/fa6";
 import { GiTeacher } from "react-icons/gi";
+
 import mentor1 from "./Image/mentor1.png";
 import mentor2 from "./Image/mentor2.png";
-import mentor3 from "./Image/mentor3.png";
+import mentor3 from "./Image/testimonials/Rohit Aggarwal.png";
+
 import homeSec12_1 from "./Image/homeSec12_1.png";
 import homeSec12_2 from "./Image/homeSec12_2.png";
 import homeSec12_3 from "./Image/homeSec12_3.png";
@@ -13,6 +15,10 @@ import course1 from "./Image/course1.png";
 import course2 from "./Image/course2.png";
 import course3 from "./Image/course3.png";
 import course4 from "./Image/course4.png";
+
+import student1 from "./Image/testimonials/Pratiksha.jpg";
+import student2 from "./Image/testimonials/Jasmine_Kaur.png";
+import student3 from "./Image/testimonials/Vibhor Grover.jpg";
 
 export const homeSec3Data = [
   {
@@ -53,9 +59,19 @@ export const homeSec3Data = [
 ];
 
 export const homeSec5Data = [
-  "Fresh Graduates looking to enter the high-growth SAP industry with in-demand skills.",
-  "Working Professionals wanting to upskill and transition into SAP roles.",
-  "Tech Enthusiasts eager to specialize in enterprise resource planning and human capital management solutions.",
+  {
+    icon: <FaGraduationCap className="  text-3xl mx-auto " />,
+    text: "Fresh Graduates looking to enter the high-growth SAP industry with in-demand skills.",
+  },
+  {
+    icon: <FaBriefcase className="  text-3xl mx-auto " />,
+    text: "Working Professionals wanting to upskill and transition into SAP roles.",
+  },
+
+  {
+    icon: <GiTeacher className=" text-3xl mx-auto " />,
+    text: "Tech Enthusiasts eager to specialize in enterprise resource planning and human capital management solutions.",
+  },
 ];
 
 export const homeSec9Data = [
@@ -132,22 +148,25 @@ export const homeSec10Data = [
 
 export const homeSec11Data = [
   {
-    name: "Rajesh Kumar",
+    image: student1,
+    name: "Pratiksha",
     designation: "SAP Consultant",
     testimonial:
       "Joining Daksha’s SAP course in Noida was the best decision for my career growth. I found the perfect opportunity to upskill and secured my new job within 3 months of completing the course.",
   },
   {
-    name: "Amit Sharma",
+    image: student3,
+    name: "Vibhor Grover",
     designation: "Student",
     testimonial:
-      "The SAP FICO training program was a game-changer for me. The comprehensive course structure provided me with hands-on experience in real-world scenarios. Thanks to the mentors at Daksha, I am confident in starting my career.",
+      "I got exactly what I was looking for. The excellent mentorship and real-world case studies in the SuccessFactors program gave me a head start in my career. Now, I feel well-trained and confident in navigating my career successfully. Daksha has been a great companion in my SAP learning journey.",
   },
   {
-    name: "Rohit Aggarwal",
+    image: student2,
+    name: "Jasmine Kaur",
     designation: "SuccessFactors Consultant",
     testimonial:
-      "I got exactly what I was looking for. The excellent mentorship and real-world case studies in the SuccessFactors program gave me a head start in my career. Now, I feel well-trained and confident in navigating my career successfully. Daksha has been a great companion in my SAP learning journey.",
+      "The SAP FICO training program was a game-changer for me. The comprehensive course structure provided me with hands-on experience in real-world scenarios. Thanks to the mentors at Daksha, I am confident in starting my career.",
   },
 ];
 

@@ -2,6 +2,7 @@ import { CalendarOutlined, ClockCircleOutlined } from "@ant-design/icons";
 import React from "react";
 import img1 from "./../../Image/homeSec1_1.png";
 import bgImg from "./../../Image/home_sec1_bg.png";
+import { Button } from "antd";
 
 const HomeSec1 = () => {
   return (
@@ -39,6 +40,9 @@ const HomeSec1 = () => {
             <h2 className="text-yellow-400">09:00 AM</h2>
           </div>
         </div>
+        <Button className=" w-fit" type="default">
+          Register for Webinar
+        </Button>
       </div>
 
       <div className="homeSec1_right relative z-10 m-auto">

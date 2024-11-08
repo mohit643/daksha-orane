@@ -20,9 +20,18 @@ const HomeSec11 = () => {
 
             <p className="span text-justify">{data?.testimonial}</p>
             <hr />
-            <div>
-              <p className="span font-bold">{data?.name}</p>
-              <p className="span">{data?.designation}</p>
+            <div className="flex gap-2 items-center">
+              <div className="bg-blue-500 p-1 w-10 rounded-full">
+                <img
+                  src={data?.image}
+                  className="rounded-full aspect-square"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p className="span font-bold">{data?.name}</p>
+                <p className="span">{data?.designation}</p>
+              </div>
             </div>
           </div>
         ))}

@@ -1,3 +1,94 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+h1 {
+  font-size: xx-large !important;
+}
+
+p,
+li {
+  font-size: small !important;
+  margin: 0% !important;
+  padding: 0% !important;
+}
+
+.secPad {
+  padding: 3rem 5rem;
+}
+
+.HomeSec2 {
+  background-color: #fffcef;
+}
+.HomeSec3_right span {
+  font-size: x-small !important;
+}
+
+.span {
+  font-size: x-small !important;
+}
+
+.HomeSec4 .icon {
+  font-size: 2rem;
+}
+
+.HomeSec4 {
+  background-color: #fffcef;
+}
+
+.homeSec3Data_box {
+  border: 1px solid #e6e7e7;
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.HomeSec5_points {
+  background-color: #fffcef;
+}
+
+.HomeSec6_images {
+  width: 100%;
+  display: flex;
+  border: 1px solid #e6e7e7;
+  border-radius: 30px;
+  padding: 2rem;
+  justify-content: space-between;
+}
+
+.HomeSec6_image {
+  height: 2rem !important;
+}
+
+.HomeSec7 {
+  background-color: #fffcef;
+}
+
+.striped-row {
+  background-color: #f3f3f3;
+}
+
+.ant-table-cell {
+  padding: 0.5rem !important;
+}
+
+.ant-table-thead .ant-table-cell {
+  font-size: larger;
+  background-color: white !important;
+}
+
+.vertical-timeline--two-columns .vertical-timeline-element-icon {
+  width: 40px;
+  height: 40px;
+  left: 50%;
+  margin-left: -21px;
+}
+
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: x-large !important;
+  }
+
+  .secPad {
+    padding: 1rem;
+  }
+}

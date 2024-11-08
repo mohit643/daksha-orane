@@ -1,0 +1,34 @@
+import React from "react";
+import { homeSec3Data } from "../../pageData";
+import { CheckCircleOutlined } from "@ant-design/icons";
+
+const HomeSec4 = () => {
+  return (
+    <div className="HomeSec4 secPad">
+      <div className="flex flex-col text-center">
+        <h1>What You Get</h1>
+        <h2>From Daksha Training</h2>
+      </div>
+
+      <div className=" mt-5 grid md:grid-cols-2  grid-cols-1 gap-5">
+        {homeSec3Data.map((data, index) => (
+          <div className="homeSec3Data_box bg-white flex gap-5 flex-col md:flex-row items-stretch border p-2 md:p-5">
+            <div className="icon mx-auto">{data.icon}</div>
+            <div className=" flex flex-col gap-2">
+              <h2>{data.heading}</h2>
+
+              {data.points.map((point, index) => (
+                <p key={index} className="flex items-start gap-2">
+                  <CheckCircleOutlined className=" mt-1 text-blue-500" />{" "}
+                  {point}
+                </p>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default HomeSec4;

@@ -1,0 +1,34 @@
+import React from "react";
+import { homeSec11Data } from "../../pageData";
+import { SiComma } from "react-icons/si";
+
+const HomeSec11 = () => {
+  return (
+    <div className="HomeSec11 secPad">
+      <h1 className="text-center">Our Students’ Testimonials</h1>
+
+      <div className=" mt-10 grid md:grid-cols-3 grid-cols-1 gap-10 ">
+        {homeSec11Data.map((data, index) => (
+          <div className="shadow-lg p-4 rounded-xl flex flex-col gap-2">
+            <div className=" flex gap-0">
+              <SiComma
+                style={{ marginRight: "-.5rem" }}
+                className=" text-blue-500 text-3xl"
+              />
+              <SiComma className=" text-blue-500 text-3xl" />
+            </div>
+
+            <p className="span text-justify">{data?.testimonial}</p>
+            <hr />
+            <div>
+              <p className="span font-bold">{data?.name}</p>
+              <p className="span">{data?.designation}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default HomeSec11;

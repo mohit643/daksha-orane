@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import "./Header.css"; // Import the CSS file for styling
 import oraneImage from "../Image/logo.png";
+import { Button } from "antd";
 
 function Header() {
   const [countdown, setCountdown] = useState({
@@ -35,32 +36,14 @@ function Header() {
 
   return (
     <header>
-      <div className="container">
+      <div className="px-5 py-2 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
         <div className="logo">
-          <img src={oraneImage} alt="Daksha Logo" />
+          <img src={oraneImage} style={{ width: "5rem" }} alt="Daksha Logo" />
           {/* <p>Daksha Software Solutions Pvt. Ltd.</p> */}
         </div>
-        <div className="countdown">
-          <div className="countdown-item">
-            <span>{countdown.days}</span>
-            <p>DAYS</p>
-          </div>
-          <div className="countdown-item">
-            <span>{countdown.hours}</span>
-            <p>HOURS</p>
-          </div>
-          <div className="countdown-item">
-            <span>{countdown.minutes}</span>
-            <p>MINUTES</p>
-          </div>
-          {/* <div className="countdown-item">
-            <span>{countdown.seconds}</span>
-            <p>SECONDS</p>
-          </div> */}
-        </div>{" "}
-         
+
         <nav>
-          <ul>
+          <ul className="flex flex-row gap-8 ">
             <li>
               <a href="/">Home</a>
             </li>
@@ -75,7 +58,7 @@ function Header() {
             </li>
           </ul>
         </nav>
-        <button className="cta-button">Register for Webinar →</button>
+        <Button type="primary">Register for Webinar →</Button>
       </div>
     </header>
   );

@@ -1,0 +1,55 @@
+import React from "react";
+import homesec2_image from "./../../Image/homesec2_image.png";
+import { GiTeacher } from "react-icons/gi";
+import { FaHandshake } from "react-icons/fa";
+
+const HomeSec3 = () => {
+  return (
+    <div className="HomeSec3 secPad flex flex-col md:flex-row gap-5 items-center">
+      <div className="HomeSec3_left flex-1">
+        <img src={homesec2_image} alt="" />
+      </div>
+      <div className="HomeSec3_right flex-1 ">
+        <div className="flex flex-col gap-5">
+          <h1>Daksha is your gateway to a thriving career in SAP.</h1>
+          <p>
+            Looking to kickstart or accelerate your career in SAP? Daksha’s
+            premium SAP certification program is designed to help you gain
+            job-ready SAP skills in just 3-4 months. Our intensive program
+            combines expert-led training, hands-on projects, mentorship, and
+            internships to equip you with the skills demanded by top employers.
+            With limited seats, internships and an intensive curriculum, this
+            program is for high-potential candidates looking for rapid career
+            growth.
+          </p>
+
+          <p>
+            Join us to transform your career prospects and unlock your potential
+            in the dynamic world of SAP.
+          </p>
+
+          <div className="flex gap-3 flex-wrap">
+            <div className="flex gap-3 items-center">
+              <GiTeacher className="text-3xl" />
+              <div className="flex flex-col gap-0">
+                <p>30+ Mentors</p>
+                <span className="">
+                  Learn from Experienced Industry Experts
+                </span>
+              </div>
+            </div>
+            <div className="flex gap-3 items-center">
+              <FaHandshake className="text-3xl" />
+              <div className="flex flex-col gap-0">
+                <p>15+ Sponsors</p>
+                <span className="">Get a Chance to Join Industry Leaders</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default HomeSec3;

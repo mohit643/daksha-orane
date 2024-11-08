@@ -8,7 +8,7 @@ const HomeSec1 = () => {
     <div className="secPad relative flex md:flex-row flex-col gap-5 bg-black md:mt-5 mt-16  text-white items-center">
       <img src={bgImg} className="absolute top-0 left-0  z-0" alt="" />
 
-      <div className="homeSec1_left flex flex-col gap-5 relative z-10 ">
+      <div className="homeSec1_left flex flex-col gap-10 relative z-10 ">
         <h1 className="text-lg text-yellow-300">How to Break Into SAP!</h1>
         <p>
           Our top industry experts will share insights on SAP careers, key
@@ -41,7 +41,7 @@ const HomeSec1 = () => {
         </div>
       </div>
 
-      <div className="homeSec1_right relative z-10">
+      <div className="homeSec1_right relative z-10 m-auto">
         <img src={img1} alt="" />
       </div>
     </div>

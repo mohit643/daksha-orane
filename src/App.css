@@ -2,6 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
+body {
+  font-family: "Lexend Deca", sans-serif;
+}
+
 h1 {
   font-size: xx-large !important;
 }
@@ -139,12 +143,22 @@ li {
   margin-left: -21px;
 }
 
-@media screen and (max-width: 768px) {
+@media (max-width: 1023px) {
   h1 {
     font-size: x-large !important;
   }
 
   .secPad {
     padding: 1rem;
+  }
+
+  .homeSection2_marquee {
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .clientLogo {
+    margin-right: 0% !important;
+    width: 50%;
   }
 }

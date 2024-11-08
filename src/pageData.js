@@ -9,6 +9,11 @@ import homeSec12_2 from "./Image/homeSec12_2.png";
 import homeSec12_3 from "./Image/homeSec12_3.png";
 import homeSec12_4 from "./Image/homeSec12_4.png";
 
+import course1 from "./Image/course1.png";
+import course2 from "./Image/course2.png";
+import course3 from "./Image/course3.png";
+import course4 from "./Image/course4.png";
+
 export const homeSec3Data = [
   {
     heading: "Hands-On SAP Training",
@@ -196,5 +201,40 @@ export const HomeSec13DataFaq = [
   {
     question:
       "What kind of support will I receive during and after the course?",
+  },
+];
+
+export const ourCoursesData = [
+  {
+    image: course1,
+    title: "Financial Mastery with SAP FICO",
+    description:
+      "Master financial processes with SAP FICO, covering accounting, reporting, and automation. Gain hands-on experience to handle tasks like month-end closing and profitability analysis.",
+    link: "",
+    duration: "4 Months",
+  },
+  {
+    image: course2,
+    title: "Empowering HR with SAP SuccessFactors",
+    description:
+      "Learn to manage talent and HR processes using SuccessFactors. Engage with live case studies to enhance your skills in recruitment, performance management, and strategic HR operations.",
+    link: "",
+    duration: "4 Months",
+  },
+  {
+    image: course3,
+    title: "Supply Chain Revolution with SAP MM & Ariba",
+    description:
+      "Streamline procurement and vendor management using SAP MM and Ariba. Tackle real-world supply chain challenges with training on sourcing, contract management, and inventory control.",
+    link: "",
+    duration: "4 Months",
+  },
+  {
+    image: course4,
+    title: "Sales Mastery with SAP SD & BRIM",
+    description:
+      "Optimize sales processes with SAP SD and BRIM. Focus on order-to-cash cycles, customer billing, and subscription-based billing, ensuring smooth sales operations and revenue management.",
+    link: "",
+    duration: "4 Months",
   },
 ];

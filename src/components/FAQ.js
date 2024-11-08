@@ -23,20 +23,22 @@ const FAQ = () => {
   };
   return (
     <div data-aos="fade-up" className="Section9FAQ secPad">
-      <h1 className="text-center mb-10">Frequently Asked Questions</h1>
+      <h2 className="text-center mb-10">Frequently Asked Questions</h2>
 
-      <Collapse
-        bordered={false}
-        defaultActiveKey={["1"]}
-        expandIcon={({ isActive }) =>
-          isActive ? <MinusOutlined /> : <PlusOutlined />
-        }
-        style={{
-          background: token.colorBgContainer,
-          textAlign: "left",
-        }}
-        items={getItems(panelStyle)}
-      />
+      <div className="w-2/3 mx-auto">
+        <Collapse
+          bordered={false}
+          defaultActiveKey={["1"]}
+          expandIcon={({ isActive }) =>
+            isActive ? <MinusOutlined /> : <PlusOutlined />
+          }
+          style={{
+            background: token.colorBgContainer,
+            textAlign: "left",
+          }}
+          items={getItems(panelStyle)}
+        />
+      </div>
     </div>
   );
 };

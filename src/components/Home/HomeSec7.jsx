@@ -22,7 +22,7 @@ const HomeSec7 = () => {
               <img src={course.image} alt={course.title} className="w-fit" />
               <div className="flex flex-col gap-8">
                 <div>
-                  <h2 className="font-bold">{course.title}</h2>
+                  <h3 className="font-bold">{course.title}</h3>
                   <p>{course.description}</p>
                 </div>
                 <div className="flex flex-col md:flex-row gap-5">

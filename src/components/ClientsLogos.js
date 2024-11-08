@@ -18,14 +18,14 @@ const ClientsLogos = () => {
   return (
     <div className="homeSection2 secPad">
       <div className="flex flex-col text-center">
-        <h1>
+        <h2>
           Our Esteemed Industry Partners – Collaborating with Leading
           Organizations
-        </h1>
-        <h2>
+        </h2>
+        <h3>
           Opening doors to internships, placements, and hands-on experience with
           industry leaders.
-        </h2>
+        </h3>
       </div>
       <div className="homeSection2_marquee">
         <Marquee direction="right" gradient={false} speed={40}>

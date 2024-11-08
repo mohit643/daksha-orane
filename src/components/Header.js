@@ -77,29 +77,12 @@ function Header() {
     <header>
       <div className="px-5 py-2 md:px-16 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
         <div className="logo">
-          <img src={oraneImage} style={{ width: "7rem" }} alt="Daksha Logo" />
+          <img
+            src={oraneImage}
+            className=" max-w-[8rem] md:max-w-[10rem] "
+            alt="Daksha Logo"
+          />
         </div>
-
-        <Space className="md:hidden inline">
-          <Button type="text" onClick={showDrawer}>
-            <MenuOutlined />
-          </Button>
-        </Space>
-        <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
-          <div className="flex flex-col gap-8 ">
-            <p onClick={() => navigate("/")}>Home</p>
-
-            <p onClick={() => navigate("/about-us")}>About Us</p>
-            <Dropdown overlay={solutions}>
-              <Space>
-                <p onClick={(e) => e.preventDefault()}>Programs</p>
-                {/* <DownOutlined /> */}
-              </Space>
-            </Dropdown>
-
-            <p onClick={() => navigate("/contact")}>Contact</p>
-          </div>
-        </Drawer>
 
         <div className="md:inline hidden">
           <div className="countdown">
@@ -121,24 +104,62 @@ function Header() {
         <div className="md:inline hidden ">
           <div className="flex items-center gap-4">
             <div className="flex flex-row gap-8 ">
-              <p onClick={() => navigate("/")}>Home</p>
+              <p className="font-bold" onClick={() => navigate("/")}>
+                Home
+              </p>
 
-              <p onClick={() => navigate("/about-us")}>About Us</p>
+              <p className="font-bold" onClick={() => navigate("/about-us")}>
+                About
+              </p>
               <Dropdown overlay={solutions}>
                 <Space>
-                  <p onClick={(e) => e.preventDefault()}>Programs</p>
-                  {/* <DownOutlined /> */}
+                  <p className="font-bold" onClick={(e) => e.preventDefault()}>
+                    Programs
+                  </p>
                 </Space>
               </Dropdown>
 
-              <p onClick={() => navigate("/contact")}>Contact</p>
+              <p className="font-bold" onClick={() => navigate("/contact")}>
+                Contact
+              </p>
             </div>
 
-            <Button className="md:inline hidden text-sm" type="primary">
+            <Button
+              className="md:inline hidden text-lg h-full rounded-xl"
+              type="primary"
+            >
               Register for Webinar →
             </Button>
           </div>
         </div>
+
+        <Space className="md:hidden inline">
+          <Button type="text" onClick={showDrawer}>
+            <MenuOutlined />
+          </Button>
+        </Space>
+        <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
+          <div className="flex flex-col gap-8 ">
+            <p className="font-bold" onClick={() => navigate("/")}>
+              Home
+            </p>
+
+            <p className="font-bold" onClick={() => navigate("/about-us")}>
+              About
+            </p>
+            <Dropdown overlay={solutions}>
+              <Space>
+                <p className="font-bold" onClick={(e) => e.preventDefault()}>
+                  Programs
+                </p>
+              </Space>
+            </Dropdown>
+
+            <p className="font-bold" onClick={() => navigate("/contact")}>
+              Contact
+            </p>
+          </div>
+        </Drawer>
       </div>
     </header>
   );

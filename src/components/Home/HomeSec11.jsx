@@ -5,7 +5,7 @@ import { SiComma } from "react-icons/si";
 const HomeSec11 = () => {
   return (
     <div className="HomeSec11 secPad">
-      <h1 className="text-center">Our Students’ Testimonials</h1>
+      <h2 className="text-center">Our Students’ Testimonials</h2>
 
       <div className=" mt-10 grid md:grid-cols-3 grid-cols-1 gap-10 ">
         {homeSec11Data.map((data, index) => (

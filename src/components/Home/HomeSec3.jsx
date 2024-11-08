@@ -5,13 +5,15 @@ import { FaHandshake } from "react-icons/fa";
 
 const HomeSec3 = () => {
   return (
-    <div className="HomeSec3 secPad flex flex-col md:flex-row gap-5 items-center">
-      <div className="HomeSec3_left flex-1">
-        <img src={homesec2_image} alt="" />
+    <div className="HomeSec3 secPad flex flex-col md:flex-row gap-16 items-center">
+      <div className="HomeSec3_left">
+        <img src={homesec2_image} className="w-full" alt="" />
       </div>
       <div className="HomeSec3_right flex-1 ">
         <div className="flex flex-col gap-5">
-          <h1>Daksha is your gateway to a thriving career in SAP.</h1>
+          <h2 className="">
+            Daksha is your gateway to a thriving career in SAP.
+          </h2>
           <p>
             Looking to kickstart or accelerate your career in SAP? Daksha’s
             premium SAP certification program is designed to help you gain

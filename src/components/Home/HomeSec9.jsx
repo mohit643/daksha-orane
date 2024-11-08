@@ -37,7 +37,9 @@ const HomeSec9 = () => {
 
   return (
     <div className="HomeSec9 HomeSec7 secPad">
-      <h1 className="mb-5">Why Choose Daksha for Your SAP Training?</h1>
+      <h2 className="mb-5 text-center">
+        Why Choose Daksha for Your SAP Training?
+      </h2>
       <Table
         dataSource={homeSec9Data}
         columns={columns}

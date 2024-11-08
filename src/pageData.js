@@ -4,7 +4,7 @@ import { GiTeacher } from "react-icons/gi";
 
 import mentor1 from "./Image/mentor1.png";
 import mentor2 from "./Image/mentor2.png";
-import mentor3 from "./Image/testimonials/Rohit Aggarwal.png";
+import mentor3 from "./Image/mentor3.png";
 
 import homeSec12_1 from "./Image/homeSec12_1.png";
 import homeSec12_2 from "./Image/homeSec12_2.png";

@@ -7,18 +7,26 @@ body {
 }
 
 h1 {
-  font-size: xx-large !important;
+  font-size: 3.5rem !important;
+}
+
+h2 {
+  font-size: 2rem !important;
+}
+
+h3 {
+  font-size: 1.5rem !important;
 }
 
 p,
 li {
-  font-size: small !important;
+  font-size: 0.9rem !important;
   margin: 0% !important;
   padding: 0% !important;
 }
 
 .secPad {
-  padding: 3rem 5rem;
+  padding: 3rem 8rem;
 }
 
 .countdown {
@@ -37,7 +45,7 @@ li {
 }
 
 .countdown-item span {
-  font-size: 15px;
+  font-size: 24px;
   font-weight: bold;
   background-color: #ffd05a;
   padding: 0.2rem;
@@ -92,7 +100,7 @@ li {
 }
 
 .span {
-  font-size: x-small !important;
+  font-size: 0.7rem !important;
 }
 
 .HomeSec4 .icon {
@@ -159,9 +167,21 @@ li {
 
 @media (max-width: 1023px) {
   h1 {
-    font-size: x-large !important;
+    font-size: 2rem !important;
+    text-wrap: wrap !important;
   }
 
+  h2 {
+    font-size: 1rem !important;
+  }
+
+  h3 {
+    font-size: 0.9rem !important;
+  }
+
+  p {
+    font-size: small !important;
+  }
   .secPad {
     padding: 1rem;
   }

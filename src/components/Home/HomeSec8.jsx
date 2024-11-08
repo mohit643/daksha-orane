@@ -16,17 +16,13 @@ const HomeSec8 = () => {
     <div className="secPad" style={{ backgroundColor: "black", padding: 10 }}>
       <div>
         <div>
-          <h1
+          <h2
             style={{ color: "white", marginBottom: 0 }}
             className="text-center"
           >
-            We guide you every step of the way, from
-          </h1>
-        </div>
-        <div>
-          <h1 style={{ color: "white", marginTop: 1 }} className="text-center">
-            learning to landing your dream job
-          </h1>
+            We guide you every step of the way, from learning to landing your
+            dream job
+          </h2>
         </div>
       </div>
       <VerticalTimeline>

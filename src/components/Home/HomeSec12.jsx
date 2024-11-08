@@ -4,7 +4,9 @@ import { HomeSec12Data } from "../../pageData";
 const HomeSec12 = () => {
   return (
     <div className="HomeSec12 secPad bg-black">
-      <h1 className="text-white mb-5">Upskill with the Right Learning</h1>
+      <h2 className="text-white mb-5 text-center">
+        Upskill with the Right Learning
+      </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4 p-4">
         {HomeSec12Data.map((item, index) => (

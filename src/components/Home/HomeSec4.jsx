@@ -6,8 +6,8 @@ const HomeSec4 = () => {
   return (
     <div className="HomeSec4 secPad">
       <div className="flex flex-col text-center">
-        <h1>Our Promise</h1>
-        <h2>Empowering You for a Rewarding Career in SAP</h2>
+        <h2>Our Promise</h2>
+        <h3>Empowering You for a Rewarding Career in SAP</h3>
       </div>
 
       <div className=" mt-5 grid md:grid-cols-2  grid-cols-1 gap-5">
@@ -15,7 +15,7 @@ const HomeSec4 = () => {
           <div className="homeSec3Data_box bg-white flex gap-5 flex-col md:flex-row items-stretch border p-2 md:p-5">
             <div className="icon mx-auto">{data.icon}</div>
             <div className=" flex flex-col gap-2">
-              <h2>{data.heading}</h2>
+              <h3>{data.heading}</h3>
 
               {data.points.map((point, index) => (
                 <p key={index} className="flex items-start gap-2">

@@ -1,6 +1,10 @@
 import { Table } from "antd";
 import React from "react";
 import { homeSec9Data } from "../../pageData";
+import { render } from "@testing-library/react";
+import { CheckCircleOutlined } from "@ant-design/icons";
+import { FaCross } from "react-icons/fa";
+import { RxCrossCircled } from "react-icons/rx";
 
 const HomeSec9 = () => {
   const columns = [
@@ -13,11 +17,21 @@ const HomeSec9 = () => {
       title: "Daksh",
       dataIndex: "daksh",
       key: "daksh",
+      render: (text) => (
+        <div className="flex items-center gap-2">
+          <CheckCircleOutlined className="text-green-500" /> <p>{text}</p>
+        </div>
+      ),
     },
     {
       title: "Other",
       dataIndex: "other",
       key: "other",
+      render: (text) => (
+        <div className="flex items-center gap-2">
+          <RxCrossCircled className="text-red-500" /> <p>{text}</p>
+        </div>
+      ),
     },
   ];
 
@@ -27,9 +41,10 @@ const HomeSec9 = () => {
       <Table
         dataSource={homeSec9Data}
         columns={columns}
-        pagination={false} // Disable pagination if not needed
+        pagination={false}
+        scroll={{ x: "100%" }}
         rowKey={(record) => record.feature}
-        rowClassName={(record, index) => (index % 2 === 0 ? "striped-row" : "")} // Apply striped row style
+        rowClassName={(record, index) => (index % 2 === 0 ? "striped-row" : "")}
       />
     </div>
   );

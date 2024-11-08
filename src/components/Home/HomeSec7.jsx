@@ -39,7 +39,7 @@ const HomeSec7 = () => {
           </div>
         </div>
       </div>
-      <div className=" mt-10 text-center">View All</div>
+      {/* <div className=" mt-10 text-center">View All</div> */}
     </div>
   );
 };

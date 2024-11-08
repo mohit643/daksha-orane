@@ -12,23 +12,50 @@ import HomeSec11 from "../components/Home/HomeSec11";
 import HomeSec12 from "../components/Home/HomeSec12";
 import HomeSec13 from "../components/Home/HomeSec13";
 import HomeSec8 from "../components/Home/HomeSec8";
+import ClientsLogos from "../components/ClientsLogos";
+import FAQ from "../components/FAQ";
 
 const Home = () => {
   return (
     <div className="">
+      {/* How to Break Into SAP! */}
       <HomeSec1 />
       <HomeSec2 />
+
+      {/* Daksha is your gateway to a thriving career in SAP. */}
       <HomeSec3 />
+
+      {/* What You Get */}
       <HomeSec4 />
+
+      {/* Who Should Apply? */}
       <HomeSec5 />
-      <HomeSec6 />
+
+      {/* Upskill you Career & Work with brands like​ */}
+      {/* <HomeSec6 /> */}
+      <ClientsLogos />
+
+      {/* Our Courses */}
       <HomeSec7 />
+
+      {/* We guide you every step of the way, from */}
       <HomeSec8 />
+
+      {/* Why Choose Daksha for Your SAP Training? */}
       <HomeSec9 />
+
+      {/* Meet Our Mentors */}
       <HomeSec10 />
+
+      {/* Our Students’ Testimonials */}
       <HomeSec11 />
+
+      {/* Upskill with the Right Learning */}
       <HomeSec12 />
-      <HomeSec13 />
+
+      {/* FAQ */}
+      {/* <HomeSec13 /> */}
+      <FAQ />
     </div>
   );
 };

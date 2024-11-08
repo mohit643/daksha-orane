@@ -17,6 +17,55 @@ li {
   padding: 3rem 5rem;
 }
 
+.countdown {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.countdown-item {
+  display: flex;
+  flex-direction: column;
+  /* gap: 1px; */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.countdown-item span {
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #ffd05a;
+  padding: 0.2rem;
+  border-radius: 8px;
+}
+
+.countdown-item p {
+  font-size: 10px !important;
+  text-transform: uppercase;
+  margin: 0px;
+}
+
+.homeSection2 {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.homeSection2_marquee {
+  border: 1px solid #777070;
+  padding: 2rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.clientLogo {
+  margin-right: 2rem;
+  height: 2rem;
+}
+
 .HomeSec2 {
   background-color: #fffcef;
 }
@@ -74,6 +123,13 @@ li {
 .ant-table-thead .ant-table-cell {
   font-size: larger;
   background-color: white !important;
+}
+
+.ant-table-cell {
+  white-space: nowrap;
+}
+.ant-table-tbody tr td {
+  font-size: 12px;
 }
 
 .vertical-timeline--two-columns .vertical-timeline-element-icon {

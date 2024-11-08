@@ -15,12 +15,12 @@ const HomeSec3 = () => {
           <p>
             Looking to kickstart or accelerate your career in SAP? Daksha’s
             premium SAP certification program is designed to help you gain
-            job-ready SAP skills in just 3-4 months. Our intensive program
+            job-ready SAP skills in just 4-5 months. Our intensive program
             combines expert-led training, hands-on projects, mentorship, and
-            internships to equip you with the skills demanded by top employers.
-            With limited seats, internships and an intensive curriculum, this
-            program is for high-potential candidates looking for rapid career
-            growth.
+            paid internships to equip you with the skills demanded by top
+            employers. With limited seats, paid internships and an intensive
+            curriculum, this program is for high-potential candidates looking
+            for rapid career growth.
           </p>
 
           <p>
@@ -28,21 +28,27 @@ const HomeSec3 = () => {
             in the dynamic world of SAP.
           </p>
 
-          <div className="flex gap-3 flex-wrap">
-            <div className="flex gap-3 items-center">
-              <GiTeacher className="text-3xl" />
+          <div className="flex gap-2 justify-between ">
+            <div className="flex gap-1 items-center">
+              <div className="bg-blue-500 p-1 rounded-full">
+                <GiTeacher className=" p-1 text-white text-4xl" />
+              </div>
               <div className="flex flex-col gap-0">
                 <p>30+ Mentors</p>
-                <span className="">
+                <span className="span">
                   Learn from Experienced Industry Experts
                 </span>
               </div>
             </div>
-            <div className="flex gap-3 items-center">
-              <FaHandshake className="text-3xl" />
+            <div className="flex gap-1 items-center">
+              <div className="bg-blue-500 p-1 rounded-full">
+                <FaHandshake className="p-1 text-white  text-4xl" />
+              </div>
               <div className="flex flex-col gap-0">
                 <p>15+ Sponsors</p>
-                <span className="">Get a Chance to Join Industry Leaders</span>
+                <span className="span">
+                  Get a Chance to Join Industry Leaders
+                </span>
               </div>
             </div>
           </div>

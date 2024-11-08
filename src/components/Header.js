@@ -1,20 +1,31 @@
 import React, { useState, useEffect } from "react";
-import "./Header.css"; // Import the CSS file for styling
 import oraneImage from "../Image/logo.png";
-import { Button } from "antd";
+import { Button, Drawer, Space } from "antd";
+import {
+  CloseOutlined,
+  MenuFoldOutlined,
+  MenuOutlined,
+} from "@ant-design/icons";
 
 function Header() {
   const [countdown, setCountdown] = useState({
     days: 0,
     hours: 0,
     minutes: 0,
-    seconds: 0,
   });
+
+  const [open, setOpen] = useState(false);
+  const showDrawer = () => {
+    setOpen(true);
+  };
+  const onClose = () => {
+    setOpen(false);
+  };
 
   useEffect(() => {
     const calculateCountdown = () => {
       const now = new Date().getTime();
-      const deadline = now + 6 * 24 * 60 * 60 * 1000; // 6 days ahead
+      const deadline = new Date("December 5, 2024 09:00:00").getTime();
 
       const distance = deadline - now;
 
@@ -23,15 +34,22 @@ function Header() {
         (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
       );
       const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-      setCountdown({ days, hours, minutes, seconds });
+      const formattedDays = String(days).padStart(2, "0");
+      const formattedHours = String(hours).padStart(2, "0");
+      const formattedMinutes = String(minutes).padStart(2, "0");
+
+      setCountdown({
+        days: formattedDays,
+        hours: formattedHours,
+        minutes: formattedMinutes,
+      });
     };
 
-    calculateCountdown(); // Run initially
-    const intervalId = setInterval(calculateCountdown, 1000); // Update every second
+    calculateCountdown();
+    const intervalId = setInterval(calculateCountdown, 1000);
 
-    return () => clearInterval(intervalId); // Cleanup interval on component unmount
+    return () => clearInterval(intervalId);
   }, []);
 
   return (
@@ -39,11 +57,15 @@ function Header() {
       <div className="px-5 py-2 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
         <div className="logo">
           <img src={oraneImage} style={{ width: "5rem" }} alt="Daksha Logo" />
-          {/* <p>Daksha Software Solutions Pvt. Ltd.</p> */}
         </div>
 
-        <nav>
-          <ul className="flex flex-row gap-8 ">
+        <Space className="md:hidden inline">
+          <Button type="text" onClick={showDrawer}>
+            <MenuOutlined />
+          </Button>
+        </Space>
+        <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
+          <ul className="flex flex-col gap-8 ">
             <li>
               <a href="/">Home</a>
             </li>
@@ -57,8 +79,47 @@ function Header() {
               <a href="/contact">Contact</a>
             </li>
           </ul>
-        </nav>
-        <Button type="primary">Register for Webinar →</Button>
+        </Drawer>
+
+        <div className="md:inline hidden">
+          <div className="countdown">
+            <div className="countdown-item">
+              <span> {countdown.days}</span> <p>Days</p>
+            </div>
+            <h1>:</h1>
+            <div className="countdown-item">
+              <span> {countdown.hours}</span> <p>Hours</p>
+            </div>
+            <h1>:</h1>
+            <div className="countdown-item">
+              <span>{countdown.minutes}</span>
+              <p>Minutes</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="md:inline hidden ">
+          <div className="flex items-center gap-4">
+            <ul className="flex flex-row gap-8 ">
+              <li>
+                <a href="/">Home</a>
+              </li>
+              <li>
+                <a href="/about-us">About Us</a>
+              </li>
+              <li>
+                <a href="/program">Program</a>
+              </li>
+              <li>
+                <a href="/contact">Contact</a>
+              </li>
+            </ul>
+
+            <Button className="md:inline hidden text-sm" type="primary">
+              Register for Webinar →
+            </Button>
+          </div>
+        </div>
       </div>
     </header>
   );

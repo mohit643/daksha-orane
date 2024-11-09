@@ -1,8 +1,7 @@
-import { GiTakeMyMoney } from "react-icons/gi";
 import CoursePageHeroSec from "../components/CoursesPage/CoursePageHeroSec";
 import coursePage1 from "../Image/coursePage1.png";
 import coursePageSec1 from "../Image/coursePageSec1.png";
-import { FaGlobe } from "react-icons/fa";
+import { FaGlobe, FaShippingFast } from "react-icons/fa";
 import { SiSimpleanalytics } from "react-icons/si";
 import { VscServerProcess } from "react-icons/vsc";
 import { RiToolsFill } from "react-icons/ri";
@@ -24,7 +23,7 @@ const Procurement = () => {
     backgroundImage: coursePageSec1,
     title: "Supply Chain Revolution with SAP MM & Ariba",
     list: [
-      "Fresh Graduates & Working Professionals",
+      "Fresh Graduates & Supply Chain Professionals",
       "4 Months Hybrid (Online + Offline)",
       "Top recruiters from TCS, Walmart, Infosys",
       "The batch starting date is 30 October 2024",
@@ -32,43 +31,43 @@ const Procurement = () => {
   };
 
   const featuresData = {
-    title: "Empower Your Career With SAP FICO",
+    title: "Empower Your Career with SAP MM & Ariba",
     section: [
       {
-        title: "Strategic Financial Management",
+        title: "Strategic Supply Chain Management",
         description:
-          "Master strategic financial decision-making and process optimization with SAP FICO, elevating your organizational impact.",
-        icon: <GiTakeMyMoney className=" p-1 text-white text-4xl" />,
+          "Master supply chain optimization and procurement processes with SAP MM & Ariba, impacting organizational efficiency and cost savings.",
+        icon: <FaShippingFast className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Global Financial Compliance",
+        title: "Global Compliance in Procurement",
         description:
-          "Navigate international financial regulations effortlessly, ensuring compliance and bolstering your organizational credibility.",
-        icon: <FaGlobe className=" p-1 text-white text-4xl" />,
+          "Navigate international procurement and supplier regulations, ensuring compliance and enhancing global sourcing credibility.",
+        icon: <FaGlobe className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Advanced Reporting and Analytics",
+        title: "Data-Driven Sourcing and Spend Analysis",
         description:
-          "Unlock real-time financial insights, providing valuable recommendations and contributing to informed business strategies with SAP FICO.",
-        icon: <SiSimpleanalytics className=" p-1 text-white text-4xl" />,
+          "Unlock insights into sourcing and spend analytics, driving data-informed decisions that optimize supplier relationships.",
+        icon: <SiSimpleanalytics className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Integrated Business Processes",
+        title: "Integrated Supply Chain Processes",
         description:
-          "Seamlessly integrate financial processes into broader operations, driving efficiency and fostering collaboration across departments.",
-        icon: <VscServerProcess className=" p-1 text-white text-4xl" />,
+          "Achieve end-to-end supply chain integration, fostering collaboration between procurement, inventory, and finance.",
+        icon: <VscServerProcess className="p-1 text-white text-4xl" />,
       },
       {
-        title: "In-Depth SAP Configuration Skills",
+        title: "Advanced Configuration Skills",
         description:
-          "Acquire expertise in customizing and optimizing SAP FICO, aligning the system perfectly with your organization's needs.",
-        icon: <RiToolsFill className=" p-1 text-white text-4xl" />,
+          "Develop configuration expertise in SAP MM and Ariba, aligning the system to meet your organization’s specific supply chain requirements.",
+        icon: <RiToolsFill className="p-1 text-white text-4xl" />,
       },
       {
         title: "Career Advancement through Certification",
         description:
-          "Propel your career with SAP FICO certification, standing out in the job market and opening doors to opportunities in finance, accounting, and consulting.",
-        icon: <FaBookBookmark className=" p-1 text-white text-4xl" />,
+          "Boost your career opportunities with certifications in SAP MM & Ariba, opening doors to roles in procurement and supply chain management.",
+        icon: <FaBookBookmark className="p-1 text-white text-4xl" />,
       },
     ],
   };
@@ -76,24 +75,24 @@ const Procurement = () => {
   const trainersData = [
     {
       image: mentor1,
-      title: "Hello there, I am Rohit!",
+      title: "Hello there, I am Amit Gupta!",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "As an SAP MM & Ariba specialist with extensive industry experience, I emphasize real-world applications of SAP, preparing you to handle complex supply chain challenges.",
     },
     {
       image: mentor2,
-      title: "Hello there, I am Manish Kumar.",
+      title: "Hello there, I am Sneha Kapoor",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "With years of SAP Ariba consulting experience, my focus is on hands-on, scenario-based training to ensure readiness for practical supply chain and procurement roles.",
     },
   ];
 
   const showCertificationData = {
     description:
-      "SAP training certifications are globally recognized and are a great way to validate your knowledge and experience for customers. Now is a great time to become a SAP certified professional—or update your existing certification. Choose from a variety of certifications related to FICO, including:",
+      "SAP certification in MM & Ariba validates your expertise and enhances your career prospects. Choose from certifications like:",
     certifications: [
-      "C TS4FI 2021 - SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 2021)",
-      "P S4FIN 2021 - SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Finance Experts (SAP S/4HANA 2021) ",
+      "C_TSCM52_67 - SAP Certified Application Associate - Procurement with SAP ERP",
+      "C_ARSUM_2302 - SAP Certified Application Associate - SAP Ariba Supplier Management",
     ],
   };
 

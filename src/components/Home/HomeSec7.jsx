@@ -1,6 +1,5 @@
 import React from "react";
 import logo from "./../../Image/logo.png";
-import course1Img from "./../../Image/course1.png";
 import { FaChalkboardTeacher, FaClock } from "react-icons/fa";
 import { Button } from "antd";
 import { ourCoursesData } from "../../pageData";

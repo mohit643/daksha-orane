@@ -4,7 +4,7 @@ import { homeSec5Data } from "../../pageData";
 const HomeSec5 = () => {
   return (
     <div className="HomeSec5 secPad bg-black">
-      <h2 className=" text-center text-white">Who Should Apply?</h2>
+      <h2 className=" text-center font-bold  text-white">Who Should Apply?</h2>
 
       <div className=" grid md:grid-cols-3 mt-5 gap-5  grid-cols-1">
         {homeSec5Data.map((data, index) => (

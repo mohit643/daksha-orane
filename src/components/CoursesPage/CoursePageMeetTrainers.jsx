@@ -3,7 +3,7 @@ import React from "react";
 const CoursePageMeetTrainers = ({ trainersData }) => {
   return (
     <div className="CoursePageMeetTrainers secPad">
-      <h2 className=" text-center mb-10">Meet Your Trainer</h2>
+      <h2 className=" text-center mb-10 font-bold ">Meet Your Trainer</h2>
       <div className="flex flex-col gap-10 md:flex-row justify-between">
         {trainersData.map((trainer, index) => {
           return (

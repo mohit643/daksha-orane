@@ -5,7 +5,6 @@ import TimelineSeparator from "@mui/lab/TimelineSeparator";
 import TimelineConnector from "@mui/lab/TimelineConnector";
 import TimelineContent from "@mui/lab/TimelineContent";
 import Card from "@mui/material/Card";
-import CardContent from "@mui/material/CardContent";
 import Typography from "@mui/material/Typography";
 import TimelineDot from "@mui/lab/TimelineDot";
 import TimelineOppositeContent, {
@@ -23,7 +22,9 @@ export default function CoursePageCurriculum({ chapters }) {
       className="secPad CoursePageCurriculum "
     >
       <div style={{ display: "flex", justifyContent: "center" }}>
-        <h1 style={{ color: "white" }}>Course Curriculum</h1>
+        <h2 className="text-center font-bold mb-10 text-white ">
+          Course Curriculum
+        </h2>
       </div>
       <Timeline
         sx={{

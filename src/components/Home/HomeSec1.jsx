@@ -15,7 +15,7 @@ const HomeSec1 = () => {
     <div className="secPad relative flex md:flex-row flex-col gap-5 bg-black mt-16 md:pt-[5rem]  text-white items-center">
       <img src={bgImg} className="absolute top-0 left-0  z-0" alt="" />
 
-      <div className="homeSec1_left flex flex-col gap-10 relative z-10  flex-1">
+      <div className="homeSec1_left flex flex-col gap-6 relative z-10  flex-1">
         <h1 className="text-nowrap text-yellow-400">How to Break Into SAP!</h1>
         <h3>
           Our top industry experts will share insights on SAP careers, key
@@ -44,20 +44,20 @@ const HomeSec1 = () => {
             </p>
           </div>
         </div>
-        <div className="flex gap-3 justify-between">
+        <div className="flex gap-3 mx-auto md:mx-0">
           <div className="flex gap-3 items-center">
-            <CalendarOutlined className="text-3xl" />
-            <h2 className="text-yellow-400">5 December 2024</h2>
+            <CalendarOutlined className="md:text-3xl text-lg" />
+            <h2 className="text-yellow-400 dateTimeLP">5 December 2024</h2>
           </div>
-          <h2 className="hidden md:inline">|</h2>
+          <h2 className="">|</h2>
           <div className="flex gap-3 items-center">
-            <ClockCircleOutlined className="text-3xl" />
-            <h2 className="text-yellow-400">09:00 AM</h2>
+            <ClockCircleOutlined className="md:text-3xl text-lg" />
+            <h2 className="text-yellow-400 dateTimeLP">09:00 AM</h2>
           </div>
         </div>
         <Button
           onClick={() => setOpenModal(!openModal)}
-          className=" w-fit"
+          className="w-fit mx-auto md:mx-0"
           type="default"
         >
           Register for Webinar

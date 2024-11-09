@@ -3,7 +3,7 @@ import React from "react";
 const CoursePageCertification = ({ showCertificationData }) => {
   return (
     <div className="CoursePageCertification secPad">
-      <h2 className=" mb-10 text-center">
+      <h2 className=" mb-10 text-center font-bold ">
         Showcase Your Proven Expertise with SAP Certification
       </h2>
       <div className=" flex flex-col md:flex-row gap-10 items-center">

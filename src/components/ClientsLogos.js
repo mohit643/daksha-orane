@@ -14,7 +14,7 @@ const ClientsLogos = () => {
   return (
     <div className="homeSection2 secPad">
       <div className="flex flex-col text-center">
-        <h2>Our Esteemed Industry Partners</h2>
+        <h2 className="font-bold ">Our Esteemed Industry Partners</h2>
         <h3>
           Opening Doors to Internships, Placements, and Real-World Experience.
         </h3>

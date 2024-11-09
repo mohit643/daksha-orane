@@ -1,10 +1,8 @@
-import { GiTakeMyMoney } from "react-icons/gi";
 import CoursePageHeroSec from "../components/CoursesPage/CoursePageHeroSec";
 import coursePage1 from "../Image/coursePage1.png";
 import coursePageSec1 from "../Image/coursePageSec1.png";
-import { FaGlobe } from "react-icons/fa";
+import { FaRegCreditCard, FaTruck, FaUsers } from "react-icons/fa";
 import { SiSimpleanalytics } from "react-icons/si";
-import { VscServerProcess } from "react-icons/vsc";
 import { RiToolsFill } from "react-icons/ri";
 import { FaBookBookmark } from "react-icons/fa6";
 import CoursePageFeatuesSec from "../components/CoursesPage/CoursePageFeatuesSec";
@@ -22,9 +20,9 @@ const Sales = () => {
   const CoursePageHeroSecData = {
     image: coursePage1,
     backgroundImage: coursePageSec1,
-    title: "Sales Mastery with SAP SD & O2C Analytics",
+    title: "Sales Mastery with SAP SD & O2C Analytics ",
     list: [
-      "Fresh Graduates & Working Professionals",
+      "Fresh Graduates & Sales Professionals",
       "4 Months Hybrid (Online + Offline)",
       "Top recruiters from TCS, Walmart, Infosys",
       "The batch starting date is 30 October 2024",
@@ -32,43 +30,43 @@ const Sales = () => {
   };
 
   const featuresData = {
-    title: "Empower Your Career With SAP FICO",
+    title: "Empower Your Career with SAP SD & BRIM",
     section: [
       {
-        title: "Strategic Financial Management",
+        title: "End-to-End Sales & Distribution",
         description:
-          "Master strategic financial decision-making and process optimization with SAP FICO, elevating your organizational impact.",
-        icon: <GiTakeMyMoney className=" p-1 text-white text-4xl" />,
+          "Gain expertise in sales order management, pricing, and distribution processes, enhancing operational efficiency.",
+        icon: <FaTruck className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Global Financial Compliance",
+        title: "Advanced Revenue Management",
         description:
-          "Navigate international financial regulations effortlessly, ensuring compliance and bolstering your organizational credibility.",
-        icon: <FaGlobe className=" p-1 text-white text-4xl" />,
+          "Navigate complex billing and revenue processes with SAP BRIM, ensuring accuracy and compliance.",
+        icon: <FaRegCreditCard className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Advanced Reporting and Analytics",
+        title: "Predictive O2C Analytics",
         description:
-          "Unlock real-time financial insights, providing valuable recommendations and contributing to informed business strategies with SAP FICO.",
-        icon: <SiSimpleanalytics className=" p-1 text-white text-4xl" />,
+          "Utilize real-time Order-to-Cash analytics to make data-driven decisions, optimizing cash flow and customer satisfaction.",
+        icon: <SiSimpleanalytics className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Integrated Business Processes",
+        title: "Integrated Customer Management",
         description:
-          "Seamlessly integrate financial processes into broader operations, driving efficiency and fostering collaboration across departments.",
-        icon: <VscServerProcess className=" p-1 text-white text-4xl" />,
+          "Achieve seamless integration of sales, billing, and customer support, enhancing customer relationships.",
+        icon: <FaUsers className="p-1 text-white text-4xl" />,
       },
       {
-        title: "In-Depth SAP Configuration Skills",
+        title: "Comprehensive Configuration Skills",
         description:
-          "Acquire expertise in customizing and optimizing SAP FICO, aligning the system perfectly with your organization's needs.",
-        icon: <RiToolsFill className=" p-1 text-white text-4xl" />,
+          "Learn advanced configuration skills in SAP SD and BRIM, aligning processes to support dynamic sales models.",
+        icon: <RiToolsFill className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Career Advancement through Certification",
+        title: "Career Growth through Certification",
         description:
-          "Propel your career with SAP FICO certification, standing out in the job market and opening doors to opportunities in finance, accounting, and consulting.",
-        icon: <FaBookBookmark className=" p-1 text-white text-4xl" />,
+          "Advance your career with SAP SD and BRIM certifications, positioning you as a competitive candidate in sales and revenue management.",
+        icon: <FaBookBookmark className="p-1 text-white text-4xl" />,
       },
     ],
   };
@@ -76,24 +74,24 @@ const Sales = () => {
   const trainersData = [
     {
       image: mentor1,
-      title: "Hello there, I am Rohit!",
+      title: "Hello there, I am Anuj Patel!",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "As an SAP SD expert, I provide in-depth, hands-on training, focusing on real-world sales and distribution scenarios and preparing you for high-demand roles.",
     },
     {
       image: mentor2,
-      title: "Hello there, I am Manish Kumar.",
+      title: "Hello there, I am Meera Singh",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "With years of experience in SAP BRIM consulting, I guide learners through hands-on training in BRIM, emphasizing the complex billing and revenue cycles. ",
     },
   ];
 
   const showCertificationData = {
     description:
-      "SAP training certifications are globally recognized and are a great way to validate your knowledge and experience for customers. Now is a great time to become a SAP certified professional—or update your existing certification. Choose from a variety of certifications related to FICO, including:",
+      "SAP SD & BRIM certifications validate your expertise and enhance your career opportunities. Certifications include:",
     certifications: [
-      "C TS4FI 2021 - SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 2021)",
-      "P S4FIN 2021 - SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Finance Experts (SAP S/4HANA 2021) ",
+      "C_TSCM62_67 - SAP Certified Application Associate - Sales and Distribution, ERP",
+      "C_BRIM_2021 - SAP Certified Application Associate - SAP Billing and Revenue Innovation Management",
     ],
   };
 

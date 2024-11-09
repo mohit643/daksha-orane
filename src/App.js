@@ -9,9 +9,12 @@ import loadingGif from "./Image/bookAnimation.gif";
 import HumanResource from "./Pages/HumanResource";
 import Sales from "./Pages/Sales";
 import Procurement from "./Pages/Procurement";
+import { Button } from "antd";
+import RegsitrationModal from "./components/Modals/RegsitrationModal";
 
 function App() {
   const location = useLocation();
+  const [openModal, setOpenModal] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -32,6 +35,16 @@ function App() {
       ) : (
         <>
           <Header />
+          <div className="inline md:hidden">
+            <Button
+              type="primary"
+              onClick={() => setOpenModal(true)}
+              className=" z-20 fixed bottom-10 right-0 mr-[-1rem] py-6 max-w-[8rem] text-wrap"
+            >
+              Register For Webinar
+            </Button>
+          </div>
+
           <TitleUpdater />
           <Routes>
             <Route path="/" element={<Home />} />
@@ -41,6 +54,11 @@ function App() {
             <Route path="/procurement" element={<Procurement />} />
           </Routes>
           <Footer />
+
+          <RegsitrationModal
+            openModal={openModal}
+            setOpenModal={setOpenModal}
+          />
         </>
       )}
     </div>

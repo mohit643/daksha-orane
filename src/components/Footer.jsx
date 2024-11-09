@@ -10,13 +10,15 @@ const Footer = () => {
         style={{ width: "7rem", margin: "0 auto" }}
         alt=""
       />
-      <h1>Subscribe to Newsletter!</h1>
-      <div className=" w-1/2 mx-auto flex gap-5">
+      <h2>Subscribe to Newsletter!</h2>
+      <div className=" md:w-1/2 w-full mx-auto flex md:flex-row flex-col  gap-5">
         <Input placeholder="Enter your email" className="rounded-full" />
-        <Button className="rounded-full">Subscribe</Button>
+        <Button className="rounded-full w-fit mx-auto md:mx-0">
+          Subscribe
+        </Button>
       </div>
 
-      <p>Copyright 2024 Dakshaskills. All Rights Reserved.</p>
+      <p className="span">Copyright 2024 Dakshaskills. All Rights Reserved.</p>
     </div>
   );
 };

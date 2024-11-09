@@ -19,11 +19,10 @@ const HomeSec8 = () => {
           <h2
             style={{
               color: "white",
-              marginBottom: 0,
               padding: "0 4rem",
               marginBottom: "3rem",
             }}
-            className="text-center"
+            className="text-center font-bold "
           >
             We guide you every step of the way, from learning to landing your
             dream job

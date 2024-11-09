@@ -1,9 +1,7 @@
 import { Table } from "antd";
 import React from "react";
 import { homeSec9Data } from "../../pageData";
-import { render } from "@testing-library/react";
 import { CheckCircleOutlined } from "@ant-design/icons";
-import { FaCross } from "react-icons/fa";
 import { RxCrossCircled } from "react-icons/rx";
 
 const HomeSec9 = () => {
@@ -37,7 +35,7 @@ const HomeSec9 = () => {
 
   return (
     <div className="HomeSec9 HomeSec7 secPad">
-      <h2 className="mb-5 text-center">
+      <h2 className="mb-5 font-bold  text-center">
         Why Choose Daksha for Your SAP Training?
       </h2>
       <Table

@@ -24,7 +24,7 @@ const HumanResource = () => {
     backgroundImage: coursePageSec1,
     title: "Empowering HR with SAP SuccessFactors",
     list: [
-      "Fresh Graduates & Working Professionals",
+      "Fresh Graduates & HR Professionals",
       "4 Months Hybrid (Online + Offline)",
       "Top recruiters from TCS, Walmart, Infosys",
       "The batch starting date is 30 October 2024",
@@ -32,43 +32,43 @@ const HumanResource = () => {
   };
 
   const featuresData = {
-    title: "Empower Your Career With SAP FICO",
+    title: "Empower Your Career with SAP SuccessFactors",
     section: [
       {
-        title: "Strategic Financial Management",
+        title: "Strategic HR Management",
         description:
-          "Master strategic financial decision-making and process optimization with SAP FICO, elevating your organizational impact.",
-        icon: <GiTakeMyMoney className=" p-1 text-white text-4xl" />,
+          "Master strategic HR processes and enhance your organizational impact with SAP SuccessFactors, transforming the employee experience.",
+        icon: <GiTakeMyMoney className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Global Financial Compliance",
+        title: "Global HR Compliance",
         description:
-          "Navigate international financial regulations effortlessly, ensuring compliance and bolstering your organizational credibility.",
-        icon: <FaGlobe className=" p-1 text-white text-4xl" />,
+          "Navigate complex HR regulations across different regions, ensuring compliance and boosting organizational integrity.",
+        icon: <FaGlobe className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Advanced Reporting and Analytics",
+        title: "Advanced Workforce Analytics",
         description:
-          "Unlock real-time financial insights, providing valuable recommendations and contributing to informed business strategies with SAP FICO.",
-        icon: <SiSimpleanalytics className=" p-1 text-white text-4xl" />,
+          "Unlock real-time insights into workforce data, driving data-driven decision-making and strategic workforce planning.",
+        icon: <SiSimpleanalytics className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Integrated Business Processes",
+        title: "Integrated HR Processes",
         description:
-          "Seamlessly integrate financial processes into broader operations, driving efficiency and fostering collaboration across departments.",
-        icon: <VscServerProcess className=" p-1 text-white text-4xl" />,
+          "Seamlessly integrate core HR functions, fostering collaboration across departments and driving HR efficiencies.",
+        icon: <VscServerProcess className="p-1 text-white text-4xl" />,
       },
       {
-        title: "In-Depth SAP Configuration Skills",
+        title: "Comprehensive Configuration Skills",
         description:
-          "Acquire expertise in customizing and optimizing SAP FICO, aligning the system perfectly with your organization's needs.",
-        icon: <RiToolsFill className=" p-1 text-white text-4xl" />,
+          "Gain expertise in configuring SAP SuccessFactors, tailoring the system to meet your organization’s unique HR needs.",
+        icon: <RiToolsFill className="p-1 text-white text-4xl" />,
       },
       {
-        title: "Career Advancement through Certification",
+        title: "Career Growth through Certification",
         description:
-          "Propel your career with SAP FICO certification, standing out in the job market and opening doors to opportunities in finance, accounting, and consulting.",
-        icon: <FaBookBookmark className=" p-1 text-white text-4xl" />,
+          "Enhance your career opportunities with SAP SuccessFactors certification, positioning yourself as a qualified HR professional in the global job market.",
+        icon: <FaBookBookmark className="p-1 text-white text-4xl" />,
       },
     ],
   };
@@ -76,24 +76,24 @@ const HumanResource = () => {
   const trainersData = [
     {
       image: mentor1,
-      title: "Hello there, I am Rohit!",
+      title: "Hello there, I am Priya Sharma!",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "With years of real-world HR and SAP SuccessFactors experience, I emphasize hands-on learning. I aim to bridge the gap between classroom concepts and actual workplace scenarios, preparing you for a career in HR transformation. ",
     },
     {
       image: mentor2,
-      title: "Hello there, I am Manish Kumar.",
+      title: "Hello there, I am Rajesh Malhotra!",
       description:
-        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+        "As an SAP SuccessFactors expert, I provide training focused on practical scenarios, ensuring you are well-prepared for interviews and the HR demands of top organizations.",
     },
   ];
 
   const showCertificationData = {
     description:
-      "SAP training certifications are globally recognized and are a great way to validate your knowledge and experience for customers. Now is a great time to become a SAP certified professional—or update your existing certification. Choose from a variety of certifications related to FICO, including:",
+      "SAP SuccessFactors Certifications can validate your HR skills globally, helping you stand out in a competitive job market. Available certifications include:",
     certifications: [
-      "C TS4FI 2021 - SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 2021)",
-      "P S4FIN 2021 - SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Finance Experts (SAP S/4HANA 2021) ",
+      "C THR81 - SAP Certified Application Associate - SAP SuccessFactors Employee Central",
+      "C_THR89 - SAP Certified Application Associate - SAP SuccessFactors Workforce Analytics & Planning",
     ],
   };
 

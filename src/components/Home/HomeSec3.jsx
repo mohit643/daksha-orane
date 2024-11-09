@@ -1,17 +1,20 @@
 import React from "react";
-import homesec2_image from "./../../Image/homesec2_image.png";
 import { GiTeacher } from "react-icons/gi";
 import { FaHandshake } from "react-icons/fa";
+import video from "../../Image/video.mp4";
 
 const HomeSec3 = () => {
   return (
-    <div className="HomeSec3 secPad flex flex-col md:flex-row gap-16 items-center">
-      <div className="HomeSec3_left">
-        <img src={homesec2_image} className="w-full" alt="" />
+    <div className="HomeSec3 secPad flex flex-col md:flex-row gap-5 md:gap-16 items-center">
+      <div className="HomeSec3_left flex-1">
+        <video width="100%" height="auto" muted autoPlay controls loop>
+          <source src={video} type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div>
       <div className="HomeSec3_right flex-1 ">
         <div className="flex flex-col gap-5">
-          <h2 className="">
+          <h2 className="font-bold ">
             Daksha is your gateway to a thriving career in SAP.
           </h2>
           <p>
@@ -30,16 +33,14 @@ const HomeSec3 = () => {
             in the dynamic world of SAP.
           </p>
 
-          <div className="flex gap-2 justify-between ">
+          <div className="flex justify-evenly flex-col md:flex-row gap-5 ">
             <div className="flex gap-1 items-center">
               <div className="bg-blue-500 p-1 rounded-full">
                 <GiTeacher className=" p-1 text-white text-4xl" />
               </div>
               <div className="flex flex-col gap-0">
-                <p>30+ Mentors</p>
-                <span className="span">
-                  Learn from Experienced Industry Experts
-                </span>
+                <p className=" font-bold">30+ Mentors</p>
+                <p className="span">Learn from Experienced Industry Experts</p>
               </div>
             </div>
             <div className="flex gap-1 items-center">
@@ -47,10 +48,8 @@ const HomeSec3 = () => {
                 <FaHandshake className="p-1 text-white  text-4xl" />
               </div>
               <div className="flex flex-col gap-0">
-                <p>15+ Sponsors</p>
-                <span className="span">
-                  Get a Chance to Join Industry Leaders
-                </span>
+                <p className=" font-bold">15+ Sponsors</p>
+                <p className="span">Get a Chance to Join Industry Leaders</p>
               </div>
             </div>
           </div>

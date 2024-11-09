@@ -1,11 +1,7 @@
 import React, { useState, useEffect } from "react";
 import oraneImage from "../Image/logo.png";
 import { Button, Collapse, Drawer, Space } from "antd";
-import {
-  CloseOutlined,
-  MenuFoldOutlined,
-  MenuOutlined,
-} from "@ant-design/icons";
+import { MenuOutlined } from "@ant-design/icons";
 import { Menu, Dropdown } from "antd";
 import { useNavigate } from "react-router-dom";
 import RegsitrationModal from "./Modals/RegsitrationModal";
@@ -127,22 +123,22 @@ function Header() {
         <div className="logo">
           <img
             src={oraneImage}
-            className=" max-w-[8rem] md:max-w-[10rem] cursor-pointer "
+            className=" max-w-[6rem] md:max-w-[10rem] cursor-pointer "
             alt="Daksha Logo"
             onClick={() => navigate("/")}
           />
         </div>
 
-        <div className="md:inline hidden pt-2">
+        <div className=" pt-2">
           <div className="countdown">
             <div className="countdown-item">
               <span> {countdown.days}</span> <p>Days</p>
             </div>
-            <h2 className="mb-5">:</h2>
+            <h2 className="md:mb-5 mb-4">:</h2>
             <div className="countdown-item">
               <span> {countdown.hours}</span> <p>Hours</p>
             </div>
-            <h2 className="mb-5">:</h2>
+            <h2 className="md:mb-5 mb-4">:</h2>
             <div className="countdown-item">
               <span>{countdown.minutes}</span>
               <p>Minutes</p>
@@ -201,7 +197,7 @@ function Header() {
           </Button>
         </Space>
         <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
-          <div className="countdown justify-center mb-10">
+          {/* <div className="countdown justify-center mb-10">
             <div className="countdown-item">
               <span> {countdown.days}</span> <p>Days</p>
             </div>
@@ -214,7 +210,7 @@ function Header() {
               <span>{countdown.minutes}</span>
               <p>Minutes</p>
             </div>
-          </div>
+          </div> */}
           <div className="flex flex-col gap-8 ">
             <p
               className="cursor-pointer menuBar"

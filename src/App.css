@@ -247,9 +247,17 @@ li {
     /* font-size: 0.5rem !important; */
   }
 
+  .countdown {
+    gap: 0.2rem !important;
+  }
+
   /* .MuiTimelineContent-root {
     padding: 0% !important;
   } */
+
+  .countdown-item span {
+    font-size: 1rem !important;
+  }
 
   .ant-collapse-header {
     padding: 0.5rem !important;
@@ -269,6 +277,15 @@ li {
   .homeSection2_marquee {
     gap: 1rem;
     padding: 1rem;
+  }
+
+  .dateTimeLP {
+    font-size: 0.8rem !important;
+  }
+
+  .countdown-item p {
+    font-size: 0.5rem !important;
+    text-transform: lowercase;
   }
 
   .clientLogo {

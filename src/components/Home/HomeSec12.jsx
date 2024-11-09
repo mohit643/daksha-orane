@@ -4,7 +4,7 @@ import { HomeSec12Data } from "../../pageData";
 const HomeSec12 = () => {
   return (
     <div className="HomeSec12 secPad bg-black">
-      <h2 className="text-white mb-5 text-center">
+      <h2 className="font-bold text-white mb-5 text-center">
         Upskill with the Right Learning
       </h2>
 

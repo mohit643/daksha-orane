@@ -151,7 +151,10 @@ function Header() {
             <div className="flex flex-row gap-8 ">
               <p
                 className="cursor-pointer menuBar"
-                onClick={() => navigate("/")}
+                onClick={() => {
+                  navigate("/");
+                  onClose();
+                }}
               >
                 Home
               </p>
@@ -197,25 +200,14 @@ function Header() {
           </Button>
         </Space>
         <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
-          {/* <div className="countdown justify-center mb-10">
-            <div className="countdown-item">
-              <span> {countdown.days}</span> <p>Days</p>
-            </div>
-            <h2 className="mb-5">:</h2>
-            <div className="countdown-item">
-              <span> {countdown.hours}</span> <p>Hours</p>
-            </div>
-            <h2 className="mb-5">:</h2>
-            <div className="countdown-item">
-              <span>{countdown.minutes}</span>
-              <p>Minutes</p>
-            </div>
-          </div> */}
           <div className="flex flex-col gap-8 ">
             <p
               className="cursor-pointer menuBar"
               style={{ padding: "1rem 0" }}
-              onClick={() => navigate("/")}
+              onClick={() => {
+                navigate("/");
+                onClose();
+              }}
             >
               Home
             </p>

@@ -11,10 +11,10 @@ import homeSec12_2 from "./Image/homeSec12_2.png";
 import homeSec12_3 from "./Image/homeSec12_3.png";
 import homeSec12_4 from "./Image/homeSec12_4.png";
 
-import course1 from "./Image/course1.png";
-import course2 from "./Image/course2.png";
-import course3 from "./Image/course3.png";
-import course4 from "./Image/course4.png";
+import course1 from "./Image/fico.png";
+import course2 from "./Image/hr.png";
+import course3 from "./Image/mm.png";
+import course4 from "./Image/sales.png";
 
 import student1 from "./Image/testimonials/Pratiksha.jpg";
 import student2 from "./Image/testimonials/Jasmine_Kaur.png";
@@ -236,6 +236,7 @@ export const ourCoursesData = [
       "Master financial processes with SAP FICO, covering accounting, reporting, and automation. Gain hands-on experience to handle tasks like month-end closing and profitability analysis.",
     link: "",
     duration: "4 Months",
+    mode: "Hybrid (Online + Offline)",
   },
   {
     image: course2,
@@ -244,6 +245,7 @@ export const ourCoursesData = [
       "Learn to manage talent and HR processes using SuccessFactors. Engage with live case studies to enhance your skills in recruitment, performance management, and strategic HR operations.",
     link: "",
     duration: "4 Months",
+    mode: "Hybrid (Online + Offline)",
   },
   {
     image: course3,
@@ -252,6 +254,7 @@ export const ourCoursesData = [
       "Streamline procurement and vendor management using SAP MM and Ariba. Tackle real-world supply chain challenges with training on sourcing, contract management, and inventory control.",
     link: "",
     duration: "4 Months",
+    mode: "Hybrid (Online + Offline)",
   },
   {
     image: course4,
@@ -260,5 +263,6 @@ export const ourCoursesData = [
       "Optimize sales processes with SAP SD and O2C Analytics. Focus on order-to-cash cycles, customer billing, and subscription-based billing, ensuring smooth sales operations and revenue management.",
     link: "",
     duration: "4 Months",
+    mode: "Hybrid (Online + Offline)",
   },
 ];

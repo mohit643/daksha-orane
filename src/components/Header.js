@@ -32,13 +32,13 @@ function Header() {
       <Menu.Item onClick={() => navigate("/fico")} key="1">
         Finance
       </Menu.Item>
-      <Menu.Item onClick={() => navigate("/vendor-portal")} key="2">
+      <Menu.Item onClick={() => navigate("/humanResource")} key="2">
         Human Resources
       </Menu.Item>
-      <Menu.Item onClick={() => navigate("/tax-tool")} key="3">
+      <Menu.Item onClick={() => navigate("/procurement")} key="3">
         Procurement
       </Menu.Item>
-      <Menu.Item onClick={() => navigate("/e-signature")} key="4">
+      <Menu.Item onClick={() => navigate("/sales")} key="4">
         Sales
       </Menu.Item>
     </Menu>

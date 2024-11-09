@@ -6,6 +6,9 @@ import Home from "./Pages/Home";
 import Fico from "./Pages/Fico";
 import { useEffect, useState } from "react";
 import loadingGif from "./Image/bookAnimation.gif";
+import HumanResource from "./Pages/HumanResource";
+import Sales from "./Pages/Sales";
+import Procurement from "./Pages/Procurement";
 
 function App() {
   const location = useLocation();
@@ -33,6 +36,9 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/Fico" element={<Fico />} />
+            <Route path="/HumanResource" element={<HumanResource />} />
+            <Route path="/sales" element={<Sales />} />
+            <Route path="/procurement" element={<Procurement />} />
           </Routes>
           <Footer />
         </>
@@ -48,6 +54,9 @@ function TitleUpdater() {
     const routeTitleMap = {
       "/": "Daksha Skill Development - Home",
       "/fico": "Fico - Daksha Skill Development",
+      "/humanResource": "SAP SuccessFactors - Daksha Skill Development",
+      "/sales": "Sales Mastery - Daksha Skill Development",
+      "/procurement": "Supply Chain Revolution - Daksha Skill Development",
     };
 
     document.title =

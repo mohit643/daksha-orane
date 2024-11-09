@@ -100,111 +100,153 @@ const Fico = () => {
   const chapters = [
     {
       chapter: "Chapter 1",
-      title: "SAP Introduction",
+      title: "Overview of ERP Systems and SAP",
       description:
-        "Get acquainted with SAP basics, project types, project initiation, and the Accelerated SAP (ASAP) methodology to kickstart your journey into SAP FICO.",
+        "Understand the fundamentals of ERP, the role of SAP in businesses, and how SAP ERP integrates various business processes to optimize operations.",
     },
     {
       chapter: "Chapter 2",
-      title: "How to Install SAP",
+      title: "SAP FICO Module Overview",
       description:
-        "Learn the essentials of SAP installation and navigation to set up your system for seamless use.",
+        "Learn the role and key functionalities of SAP FICO, including its integration with other modules to manage financial operations seamlessly.",
     },
     {
       chapter: "Chapter 3",
-      title: "Enterprise Structure",
+      title: "Organizational Structure in Financial Accounting",
       description:
-        "Explore the organizational framework of SAP FICO, covering its components for effective business management.",
+        "Explore how to set up company codes, business areas, and segments to organize and manage financial data effectively in SAP.",
     },
     {
       chapter: "Chapter 4",
-      title: "Basic Setting",
+      title: "Chart of Accounts (COA)",
       description:
-        "Master fundamental settings such as PPV, FYV, FSV, NR, DT, PK, and TG to lay the groundwork for SAP FICO configuration.",
+        "Define and configure the Chart of Accounts, a fundamental setup that categorizes all financial transactions in SAP.",
     },
     {
       chapter: "Chapter 5",
-      title: "GL Settings",
+      title: "Configuring General Ledger (GL) Accounts",
       description:
-        "Dive into General Ledger settings, including chart of accounts, account groups, GL creation, and field control.",
+        "Gain insights into the structure and configuration of GL accounts for accurate recording of financial transactions.",
     },
     {
       chapter: "Chapter 6",
-      title: "Document Posting",
+      title: "Journal Entries and Posting Transactions",
       description:
-        "Understand the ins and outs of document posting, including transactions like F-02, FB50, document reversal, and various document-related processes.",
+        "Learn the process of posting manual and automated journal entries, ensuring precise documentation of business transactions.",
     },
     {
       chapter: "Chapter 7",
-      title: "Foreign Currency Settings",
+      title: "Financial Closing and Reporting",
       description:
-        "Navigate the complexities of foreign currency settings, covering introduction, configuration, transaction ratio logic, and quotation management.",
+        "Understand the monthly and annual financial closing processes, including adjustments and period-end reporting.",
     },
     {
       chapter: "Chapter 8",
-      title: "Account Payable",
+      title: "Vendor Master Data Management",
       description:
-        "Explore the world of accounts payable, from basic settings to vendor master data, invoice postings, down payments, and terms of payment.",
+        "Master the setup and maintenance of vendor data, ensuring streamlined purchasing and accurate records in Accounts Payable.",
     },
     {
       chapter: "Chapter 9",
-      title: "Withholding Tax/Direct Tax",
+      title: "Invoice and Payment Processes",
       description:
-        "Understand the nuances of withholding tax, from introduction to configuration and testing.",
+        "Explore the processes involved in managing vendor invoices, payment scheduling, and terms for timely payments.",
     },
     {
       chapter: "Chapter 10",
-      title: "Account Receivable",
+      title: "Automatic Payment Program (APP)",
       description:
-        "Master account receivable processes, covering configuration, customer master data, transaction postings, and dunning.",
+        "Automate mass payments by configuring the APP, enabling efficient bulk transactions for vendor payments.",
     },
     {
       chapter: "Chapter 11",
-      title: "Asset Accounting",
+      title: "Customer Master Data Management",
       description:
-        "Learn asset accounting, including asset transactions, asset master data, and asset reporting in SAP.",
+        "Learn to manage customer data for effective credit control and streamlined billing in Accounts Receivable.",
     },
     {
       chapter: "Chapter 12",
-      title: "Bank Accounting",
+      title: "Invoice Processing and Receivables Management",
       description:
-        "Delve into bank accounting, focusing on the configuration and processes involved in managing bank transactions and balances.",
+        "Understand how to create, track, and manage customer invoices, credit terms, and collection procedures.",
     },
     {
       chapter: "Chapter 13",
-      title: "Cost Element Accounting",
+      title: "Dunning Procedures and Collection Management",
       description:
-        "Understand cost element accounting for the classification of costs in the SAP system and its impact on financial reporting.",
+        "Set up and execute automated dunning for overdue accounts, enhancing the efficiency of receivables management.",
     },
     {
       chapter: "Chapter 14",
-      title: "Cost Center Accounting",
+      title: "Asset Master Data Setup",
       description:
-        "Learn the ins and outs of cost center accounting, including cost allocation, reporting, and budgeting in SAP FICO.",
+        "Configure asset master records to track and manage physical assets throughout their lifecycle.",
     },
     {
       chapter: "Chapter 15",
-      title: "Internal Orders",
+      title: "Asset Life Cycle Management",
       description:
-        "Master internal orders in SAP, including order types, settlements, and reporting to track internal costs effectively.",
+        "Learn the stages of asset lifecycle, including acquisition, transfer, and retirement, for comprehensive asset tracking.",
     },
     {
       chapter: "Chapter 16",
-      title: "Profit Center Accounting",
+      title: "Depreciation and Periodic Processing",
       description:
-        "Learn about profit center accounting, covering profit center master data, allocations, and internal reporting structures.",
+        "Set up and process asset depreciation, ensuring adherence to financial reporting standards.",
     },
     {
       chapter: "Chapter 17",
-      title: "Profitability Analysis (CO-PA)",
+      title: "Bank Master Data and House Banks",
       description:
-        "Understand profitability analysis (CO-PA) for reporting and analyzing profitability across different dimensions in SAP.",
+        "Define and manage house banks and bank accounts, essential for efficient cash flow and transaction management.",
     },
     {
       chapter: "Chapter 18",
-      title: "SAP FICO Reporting",
+      title: "Electronic Bank Reconciliation",
       description:
-        "Explore various reporting tools and techniques in SAP FICO, focusing on financial reporting, cost reporting, and performance analysis.",
+        "Automate the bank reconciliation process to ensure accurate reflection of bank transactions in SAP.",
+    },
+    {
+      chapter: "Chapter 19",
+      title: "Cost Element Accounting",
+      description:
+        "Configure primary and secondary cost elements, vital for accurate cost tracking and integration with other processes.",
+    },
+    {
+      chapter: "Chapter 20",
+      title: "Cost Center and Profit Center Accounting",
+      description:
+        "Set up cost and profit centers, allowing for expense allocation and tracking profitability by business segments.",
+    },
+    {
+      chapter: "Chapter 21",
+      title: "Budgeting and Planning",
+      description:
+        "Learn to set up budgets, track expenditures, and perform variance analysis for better financial control.",
+    },
+    {
+      chapter: "Chapter 22",
+      title: "Configuring Profit Centers",
+      description:
+        "Set up profit centers to manage transfer pricing and analyze profitability on a more granular level.",
+    },
+    {
+      chapter: "Chapter 23",
+      title: "Segment Reporting and Analysis",
+      description:
+        "Generate financial reports by segments, gaining insights into performance by business unit or area.",
+    },
+    {
+      chapter: "Chapter 24",
+      title: "Real-Time Financial Reporting Tools",
+      description:
+        "Utilize SAP Fiori and SAP Analytics Cloud for real-time financial report generation and analysis.",
+    },
+    {
+      chapter: "Chapter 25",
+      title: "Custom Report Creation",
+      description:
+        "Learn to create customized financial reports for balance sheets, income statements, and cash flow, supporting strategic decision-making.",
     },
   ];
 

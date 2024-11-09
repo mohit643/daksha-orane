@@ -255,9 +255,9 @@ export const ourCoursesData = [
   },
   {
     image: course4,
-    title: "Sales Mastery with SAP SD & BRIM",
+    title: "Sales Mastery with SAP SD & O2C Analytics",
     description:
-      "Optimize sales processes with SAP SD and BRIM. Focus on order-to-cash cycles, customer billing, and subscription-based billing, ensuring smooth sales operations and revenue management.",
+      "Optimize sales processes with SAP SD and O2C Analytics. Focus on order-to-cash cycles, customer billing, and subscription-based billing, ensuring smooth sales operations and revenue management.",
     link: "",
     duration: "4 Months",
   },

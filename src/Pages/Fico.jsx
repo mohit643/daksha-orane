@@ -16,6 +16,7 @@ import CoursePageCertification from "../components/CoursesPage/CoursePageCertifi
 import CoursePageSignUpForm from "../components/CoursesPage/CoursePageSignUpForm";
 import ClientsLogos from "../components/ClientsLogos";
 import FAQ from "../components/FAQ";
+import CoursePageCurriculum from "../components/CoursesPage/CoursePageCurriculum";
 
 const Fico = () => {
   const CoursePageHeroSecData = {
@@ -96,11 +97,123 @@ const Fico = () => {
     ],
   };
 
+  const chapters = [
+    {
+      chapter: "Chapter 1",
+      title: "SAP Introduction",
+      description:
+        "Get acquainted with SAP basics, project types, project initiation, and the Accelerated SAP (ASAP) methodology to kickstart your journey into SAP FICO.",
+    },
+    {
+      chapter: "Chapter 2",
+      title: "How to Install SAP",
+      description:
+        "Learn the essentials of SAP installation and navigation to set up your system for seamless use.",
+    },
+    {
+      chapter: "Chapter 3",
+      title: "Enterprise Structure",
+      description:
+        "Explore the organizational framework of SAP FICO, covering its components for effective business management.",
+    },
+    {
+      chapter: "Chapter 4",
+      title: "Basic Setting",
+      description:
+        "Master fundamental settings such as PPV, FYV, FSV, NR, DT, PK, and TG to lay the groundwork for SAP FICO configuration.",
+    },
+    {
+      chapter: "Chapter 5",
+      title: "GL Settings",
+      description:
+        "Dive into General Ledger settings, including chart of accounts, account groups, GL creation, and field control.",
+    },
+    {
+      chapter: "Chapter 6",
+      title: "Document Posting",
+      description:
+        "Understand the ins and outs of document posting, including transactions like F-02, FB50, document reversal, and various document-related processes.",
+    },
+    {
+      chapter: "Chapter 7",
+      title: "Foreign Currency Settings",
+      description:
+        "Navigate the complexities of foreign currency settings, covering introduction, configuration, transaction ratio logic, and quotation management.",
+    },
+    {
+      chapter: "Chapter 8",
+      title: "Account Payable",
+      description:
+        "Explore the world of accounts payable, from basic settings to vendor master data, invoice postings, down payments, and terms of payment.",
+    },
+    {
+      chapter: "Chapter 9",
+      title: "Withholding Tax/Direct Tax",
+      description:
+        "Understand the nuances of withholding tax, from introduction to configuration and testing.",
+    },
+    {
+      chapter: "Chapter 10",
+      title: "Account Receivable",
+      description:
+        "Master account receivable processes, covering configuration, customer master data, transaction postings, and dunning.",
+    },
+    {
+      chapter: "Chapter 11",
+      title: "Asset Accounting",
+      description:
+        "Learn asset accounting, including asset transactions, asset master data, and asset reporting in SAP.",
+    },
+    {
+      chapter: "Chapter 12",
+      title: "Bank Accounting",
+      description:
+        "Delve into bank accounting, focusing on the configuration and processes involved in managing bank transactions and balances.",
+    },
+    {
+      chapter: "Chapter 13",
+      title: "Cost Element Accounting",
+      description:
+        "Understand cost element accounting for the classification of costs in the SAP system and its impact on financial reporting.",
+    },
+    {
+      chapter: "Chapter 14",
+      title: "Cost Center Accounting",
+      description:
+        "Learn the ins and outs of cost center accounting, including cost allocation, reporting, and budgeting in SAP FICO.",
+    },
+    {
+      chapter: "Chapter 15",
+      title: "Internal Orders",
+      description:
+        "Master internal orders in SAP, including order types, settlements, and reporting to track internal costs effectively.",
+    },
+    {
+      chapter: "Chapter 16",
+      title: "Profit Center Accounting",
+      description:
+        "Learn about profit center accounting, covering profit center master data, allocations, and internal reporting structures.",
+    },
+    {
+      chapter: "Chapter 17",
+      title: "Profitability Analysis (CO-PA)",
+      description:
+        "Understand profitability analysis (CO-PA) for reporting and analyzing profitability across different dimensions in SAP.",
+    },
+    {
+      chapter: "Chapter 18",
+      title: "SAP FICO Reporting",
+      description:
+        "Explore various reporting tools and techniques in SAP FICO, focusing on financial reporting, cost reporting, and performance analysis.",
+    },
+  ];
+
   return (
     <div className="">
       <CoursePageHeroSec CoursePageHeroSecData={CoursePageHeroSecData} />
       <CoursePageFeatuesSec featuresData={featuresData} />
       <CoursePageMeetTrainers trainersData={trainersData} />
+      <CoursePageCurriculum chapters={chapters} />
       <CoursePageCertification showCertificationData={showCertificationData} />
       <CoursePageSignUpForm />
       <ClientsLogos />

@@ -26,7 +26,7 @@ li {
 }
 
 .secPad {
-  padding: 3rem 8rem;
+  padding: 3rem 4rem;
 }
 
 .countdown {
@@ -46,7 +46,7 @@ li {
 
 .countdown-item span {
   font-size: 24px;
-  font-weight: bold;
+  font-weight: lighter;
   background-color: #ffd05a;
   padding: 0 0.5rem;
   border-radius: 8px;
@@ -163,6 +163,55 @@ li {
   height: 40px;
   left: 50%;
   margin-left: -21px;
+}
+
+.cardWidh {
+  width: "60%";
+}
+.ChapterCSS {
+  padding-top: 0 !important;
+}
+.Container {
+  min-height: 135px !important;
+  gap: 80px !important;
+}
+
+@media (max-width: 1024px) {
+  /* Tablet screens */
+  .cardWidth {
+    width: 80%;
+  }
+  .Container {
+    gap: 60px !important;
+    min-height: 120px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Small tablet and mobile screens */
+  .cardWidth {
+    width: 90%;
+  }
+  .Container {
+    gap: 40px !important;
+    min-height: 100px !important;
+  }
+}
+@media (max-width: 480px) {
+  /* Mobile screens */
+  .cardWidth {
+    width: 100%;
+  }
+  .Container {
+    gap: 10px !important;
+    min-height: 80px !important;
+  }
+  .ChapterCSS {
+    padding-top: 10px !important; /* Add some padding for better spacing on smaller screens */
+  }
+  .css-1mp2kq2-MuiTimeline-root .MuiTimelineOppositeContent-root {
+    flex: 0.6 !important;
+  }
 }
 
 @media (max-width: 1023px) {

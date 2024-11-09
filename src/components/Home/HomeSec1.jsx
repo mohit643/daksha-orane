@@ -53,9 +53,9 @@ const HomeSec1 = () => {
             <h2 className="text-yellow-400">09:00 AM</h2>
           </div>
         </div>
-        {/* <Button className=" w-fit" type="default">
+        <Button className=" w-fit" type="default">
           Register for Webinar
-        </Button> */}
+        </Button>
       </div>
 
       <div className="homeSec1_right relative z-10 m-auto flex-1">

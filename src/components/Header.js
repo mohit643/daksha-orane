@@ -28,16 +28,16 @@ function Header() {
   const solutions = (
     <Menu>
       <Menu.Item onClick={() => navigate("/fico")} key="1">
-        FICO
+        Finance
       </Menu.Item>
       <Menu.Item onClick={() => navigate("/vendor-portal")} key="2">
-        Vendor Management
+        Human Resources
       </Menu.Item>
       <Menu.Item onClick={() => navigate("/tax-tool")} key="3">
-        Tax Compliance
+        Procurement
       </Menu.Item>
       <Menu.Item onClick={() => navigate("/e-signature")} key="4">
-        Digital Signature
+        Sales
       </Menu.Item>
     </Menu>
   );
@@ -78,8 +78,9 @@ function Header() {
         <div className="logo">
           <img
             src={oraneImage}
-            className=" max-w-[8rem] md:max-w-[10rem] "
+            className=" max-w-[8rem] md:max-w-[10rem] cursor-pointer "
             alt="Daksha Logo"
+            onClick={() => navigate("/")}
           />
         </div>
 
@@ -103,22 +104,34 @@ function Header() {
         <div className="md:inline hidden ">
           <div className="flex items-center gap-4">
             <div className="flex flex-row gap-8 ">
-              <p className="font-bold" onClick={() => navigate("/")}>
+              <p
+                className="cursor-pointer menuBar"
+                onClick={() => navigate("/")}
+              >
                 Home
               </p>
 
-              <p className="font-bold" onClick={() => navigate("/about-us")}>
+              <p
+                className="cursor-pointer menuBar"
+                onClick={() => navigate("/about-us")}
+              >
                 About
               </p>
               <Dropdown overlay={solutions}>
                 <Space>
-                  <p className="font-bold" onClick={(e) => e.preventDefault()}>
+                  <p
+                    className="cursor-pointer menuBar"
+                    onClick={(e) => e.preventDefault()}
+                  >
                     Programs
                   </p>
                 </Space>
               </Dropdown>
 
-              <p className="font-bold" onClick={() => navigate("/contact")}>
+              <p
+                className="cursor-pointer menuBar"
+                onClick={() => navigate("/contact")}
+              >
                 Contact
               </p>
             </div>
@@ -139,22 +152,37 @@ function Header() {
         </Space>
         <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
           <div className="flex flex-col gap-8 ">
-            <p className="font-bold" onClick={() => navigate("/")}>
+            <p
+              className="cursor-pointer menuBar"
+              style={{ padding: "1rem 0" }}
+              onClick={() => navigate("/")}
+            >
               Home
             </p>
 
-            <p className="font-bold" onClick={() => navigate("/about-us")}>
+            <p
+              className="cursor-pointer menuBar"
+              style={{ padding: "1rem 0" }}
+              onClick={() => navigate("/about-us")}
+            >
               About
             </p>
             <Dropdown overlay={solutions}>
               <Space>
-                <p className="font-bold" onClick={(e) => e.preventDefault()}>
+                <p
+                  className="cursor-pointer menuBar"
+                  onClick={(e) => e.preventDefault()}
+                >
                   Programs
                 </p>
               </Space>
             </Dropdown>
 
-            <p className="font-bold" onClick={() => navigate("/contact")}>
+            <p
+              className="cursor-pointer menuBar"
+              style={{ padding: "1rem 0" }}
+              onClick={() => navigate("/contact")}
+            >
               Contact
             </p>
           </div>

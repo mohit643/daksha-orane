@@ -8,7 +8,7 @@ const CoursePageMeetTrainers = ({ trainersData }) => {
         {trainersData.map((trainer, index) => {
           return (
             <div key={index} className="flex flex-col items-center">
-              <div className=" bg-blue-500 rounded-full p-5">
+              <div className="  border-2  border-blue-500 rounded-full p-3">
                 <img
                   src={trainer.image}
                   alt={trainer.title}

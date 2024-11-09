@@ -13,7 +13,9 @@ function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    setIsLoading(true); // Set loading to true on each route change
+  }, [location]);
+
+  useEffect(() => {
     const timer = setTimeout(() => setIsLoading(false), 2000);
     return () => clearTimeout(timer);
   }, [location]);

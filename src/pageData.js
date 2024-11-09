@@ -234,7 +234,7 @@ export const ourCoursesData = [
     title: "Financial Mastery with SAP FICO",
     description:
       "Master financial processes with SAP FICO, covering accounting, reporting, and automation. Gain hands-on experience to handle tasks like month-end closing and profitability analysis.",
-    link: "",
+    link: "/fico",
     duration: "4 Months",
     mode: "Hybrid (Online + Offline)",
   },
@@ -243,7 +243,7 @@ export const ourCoursesData = [
     title: "Empowering HR with SAP SuccessFactors",
     description:
       "Learn to manage talent and HR processes using SuccessFactors. Engage with live case studies to enhance your skills in recruitment, performance management, and strategic HR operations.",
-    link: "",
+    link: "/humanResource",
     duration: "4 Months",
     mode: "Hybrid (Online + Offline)",
   },
@@ -252,7 +252,7 @@ export const ourCoursesData = [
     title: "Supply Chain Revolution with SAP MM & Ariba",
     description:
       "Streamline procurement and vendor management using SAP MM and Ariba. Tackle real-world supply chain challenges with training on sourcing, contract management, and inventory control.",
-    link: "",
+    link: "/procurement",
     duration: "4 Months",
     mode: "Hybrid (Online + Offline)",
   },
@@ -261,7 +261,7 @@ export const ourCoursesData = [
     title: "Sales Mastery with SAP SD & O2C Analytics",
     description:
       "Optimize sales processes with SAP SD and O2C Analytics. Focus on order-to-cash cycles, customer billing, and subscription-based billing, ensuring smooth sales operations and revenue management.",
-    link: "",
+    link: "/sales",
     duration: "4 Months",
     mode: "Hybrid (Online + Offline)",
   },

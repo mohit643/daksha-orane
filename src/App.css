@@ -182,6 +182,26 @@ li {
   flex-direction: row-reverse !important;
 }
 
+.HomeSec7 {
+  display: flex;
+  gap: 5rem;
+}
+
+.HomeSec7_left {
+  position: sticky;
+  top: 2rem; /* Adjust this value as needed */
+  height: 100vh;
+}
+
+.HomeSec7_right {
+  position: relative;
+}
+
+.course-card {
+  opacity: 0; /* Start cards hidden */
+  margin-top: 4rem; /* Gap between each card */
+}
+
 @media (max-width: 1024px) {
   /* Tablet screens */
   .cardWidth {

@@ -8,9 +8,11 @@ import {
 } from "@ant-design/icons";
 import { Menu, Dropdown } from "antd";
 import { useNavigate } from "react-router-dom";
+import RegsitrationModal from "./Modals/RegsitrationModal";
 
 function Header() {
   const navigate = useNavigate();
+  const [openModal, setOpenModal] = React.useState(false);
   const [countdown, setCountdown] = useState({
     days: 0,
     hours: 0,
@@ -139,6 +141,7 @@ function Header() {
             <Button
               className="md:inline hidden text-lg h-full rounded-xl"
               type="primary"
+              onClick={() => setOpenModal(!openModal)}
             >
               Register for Webinar →
             </Button>
@@ -188,6 +191,8 @@ function Header() {
           </div>
         </Drawer>
       </div>
+
+      <RegsitrationModal openModal={openModal} setOpenModal={setOpenModal} />
     </header>
   );
 }

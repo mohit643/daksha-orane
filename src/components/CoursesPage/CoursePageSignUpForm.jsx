@@ -1,11 +1,16 @@
 import React from "react";
-import { Form, Input, Checkbox, Button } from "antd";
+import { Form, Input, Checkbox, Button, notification } from "antd";
 
 const CoursePageSignUpForm = () => {
   const [form] = Form.useForm();
 
   const onFinish = (values) => {
     console.log("Form values:", values);
+    notification.success({
+      message: "Registration Successful",
+      description: "You have successfully registered for the webinar",
+    });
+    form.resetFields();
   };
   return (
     <div className="CoursePageSignUpForm secPad softBg">
@@ -80,7 +85,7 @@ const CoursePageSignUpForm = () => {
               ]}
             >
               <Checkbox>
-                I understand a fee of ₹200 is required to complete my
+                I understand a fee of ₹199 is required to complete my
                 registration.
               </Checkbox>
             </Form.Item>

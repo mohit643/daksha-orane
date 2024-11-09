@@ -7,8 +7,10 @@ import React from "react";
 import img1 from "./../../Image/homeSec1_1.png";
 import bgImg from "./../../Image/home_sec1_bg.png";
 import { Button } from "antd";
+import RegsitrationModal from "../Modals/RegsitrationModal";
 
 const HomeSec1 = () => {
+  const [openModal, setOpenModal] = React.useState(false);
   return (
     <div className="secPad relative flex md:flex-row flex-col gap-5 bg-black mt-16 md:pt-[5rem]  text-white items-center">
       <img src={bgImg} className="absolute top-0 left-0  z-0" alt="" />
@@ -53,7 +55,11 @@ const HomeSec1 = () => {
             <h2 className="text-yellow-400">09:00 AM</h2>
           </div>
         </div>
-        <Button className=" w-fit" type="default">
+        <Button
+          onClick={() => setOpenModal(!openModal)}
+          className=" w-fit"
+          type="default"
+        >
           Register for Webinar
         </Button>
       </div>
@@ -61,6 +67,8 @@ const HomeSec1 = () => {
       <div className="homeSec1_right relative z-10 m-auto flex-1">
         <img src={img1} alt="" />
       </div>
+
+      <RegsitrationModal openModal={openModal} setOpenModal={setOpenModal} />
     </div>
   );
 };

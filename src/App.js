@@ -29,6 +29,7 @@ function App() {
       ) : (
         <>
           <Header />
+          <TitleUpdater />
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/Fico" element={<Fico />} />
@@ -38,6 +39,22 @@ function App() {
       )}
     </div>
   );
+}
+
+function TitleUpdater() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const routeTitleMap = {
+      "/": "Daksha Skill Development - Home",
+      "/fico": "Fico - Daksha Skill Development",
+    };
+
+    document.title =
+      routeTitleMap[location.pathname] || "Daksha Skill Development";
+  }, [location.pathname]);
+
+  return null;
 }
 
 export default App;

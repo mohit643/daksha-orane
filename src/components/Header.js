@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import oraneImage from "../Image/logo.png";
-import { Button, Drawer, Space } from "antd";
+import { Button, Collapse, Drawer, Space } from "antd";
 import {
   CloseOutlined,
   MenuFoldOutlined,
@@ -26,6 +26,53 @@ function Header() {
   const onClose = () => {
     setOpen(false);
   };
+
+  const items = [
+    {
+      key: "solutions",
+      label: "Programs",
+      children: (
+        <>
+          <p className="navbarMobileLinkP" onClick={() => navigate("/fico")}>
+            Finance
+          </p>
+          <p
+            className="navbarMobileLinkP"
+            onClick={() => navigate("/humanResource")}
+          >
+            Human Resources
+          </p>
+          <p
+            className="navbarMobileLinkP"
+            onClick={() => navigate("/procurement")}
+          >
+            Procurement
+          </p>
+          <p className="navbarMobileLinkP" onClick={() => navigate("/sales")}>
+            Sales
+          </p>
+        </>
+      ),
+    },
+
+    // {
+    //   key: "contact",
+    //   label: "Contact",
+    //   children: (
+    //     <>
+    //       <p className="navbarMobileLinkP">
+    //         <PhoneOutlined /> 01204496788
+    //       </p>
+    //       <p className="navbarMobileLinkP">
+    //         <MailOutlined />{" "}
+    //         <a href="mailto:sales@oraneconsulting.com">
+    //           sales@oraneconsulting.com
+    //         </a>
+    //       </p>
+    //     </>
+    //   ),
+    // },
+  ];
 
   const solutions = (
     <Menu>
@@ -75,7 +122,7 @@ function Header() {
   }, []);
 
   return (
-    <header>
+    <header className="header">
       <div className="px-5 py-2 md:px-16 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
         <div className="logo">
           <img
@@ -154,6 +201,20 @@ function Header() {
           </Button>
         </Space>
         <Drawer title="Menu" onClose={onClose} placement="left" open={open}>
+          <div className="countdown justify-center mb-10">
+            <div className="countdown-item">
+              <span> {countdown.days}</span> <p>Days</p>
+            </div>
+            <h2 className="mb-5">:</h2>
+            <div className="countdown-item">
+              <span> {countdown.hours}</span> <p>Hours</p>
+            </div>
+            <h2 className="mb-5">:</h2>
+            <div className="countdown-item">
+              <span>{countdown.minutes}</span>
+              <p>Minutes</p>
+            </div>
+          </div>
           <div className="flex flex-col gap-8 ">
             <p
               className="cursor-pointer menuBar"
@@ -170,16 +231,14 @@ function Header() {
             >
               About
             </p>
-            <Dropdown overlay={solutions}>
-              <Space>
-                <p
-                  className="cursor-pointer menuBar"
-                  onClick={(e) => e.preventDefault()}
-                >
-                  Programs
-                </p>
-              </Space>
-            </Dropdown>
+            <Collapse
+              ghost
+              expandIconPosition="end"
+              items={items.map((item) => ({
+                ...item,
+                children: <div onClick={onClose}>{item.children}</div>,
+              }))}
+            />
 
             <p
               className="cursor-pointer menuBar"

@@ -220,6 +220,14 @@ li {
   }
 }
 
+.ant-drawer .ant-collapse-header {
+  padding: 0% !important;
+}
+.navbarMobileLinkP {
+  font-size: small !important;
+  margin-top: 1rem !important;
+}
+
 @media (max-width: 1023px) {
   h1 {
     font-size: 2rem !important;
@@ -228,6 +236,23 @@ li {
 
   h2 {
     font-size: 1rem !important;
+  }
+
+  h6 {
+    font-size: 0.5rem !important;
+  }
+
+  .MuiTimelineOppositeContent-root {
+    padding: 0% !important;
+    /* font-size: 0.5rem !important; */
+  }
+
+  /* .MuiTimelineContent-root {
+    padding: 0% !important;
+  } */
+
+  .ant-collapse-header {
+    padding: 0.5rem !important;
   }
 
   h3 {

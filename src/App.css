@@ -167,6 +167,7 @@ li {
 
 .cardWidh {
   width: "60%";
+  margin-bottom: 1rem !important;
 }
 .ChapterCSS {
   padding-top: 0 !important;
@@ -174,6 +175,11 @@ li {
 .Container {
   min-height: 135px !important;
   gap: 80px !important;
+}
+
+.CoursePageCurriculum .ant-collapse-header {
+  align-items: center !important;
+  flex-direction: row-reverse !important;
 }
 
 @media (max-width: 1024px) {

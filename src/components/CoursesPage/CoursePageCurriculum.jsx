@@ -11,11 +11,18 @@ import TimelineDot from "@mui/lab/TimelineDot";
 import TimelineOppositeContent, {
   timelineOppositeContentClasses,
 } from "@mui/lab/TimelineOppositeContent";
+import { Collapse } from "antd";
+import { PlusOutlined } from "@ant-design/icons";
+
+const { Panel } = Collapse;
 
 export default function CoursePageCurriculum({ chapters }) {
   return (
-    <div style={{ backgroundColor: "black" }}>
-      <div style={{ display: "flex", justifyContent: "center", padding: 40 }}>
+    <div
+      style={{ backgroundColor: "black" }}
+      className="secPad CoursePageCurriculum "
+    >
+      <div style={{ display: "flex", justifyContent: "center" }}>
         <h1 style={{ color: "white" }}>Course Curriculum</h1>
       </div>
       <Timeline
@@ -45,14 +52,22 @@ export default function CoursePageCurriculum({ chapters }) {
                   boxShadow: "0px 0px 8px rgba(0, 0, 0, 0.2)",
                 }}
               >
-                <CardContent>
-                  <Typography variant="h6" component="div">
-                    {chapter.title}
-                  </Typography>
-                  <Typography variant="body2" color="textSecondary">
-                    {chapter.description}
-                  </Typography>
-                </CardContent>
+                <Collapse
+                  expandIcon={({ isActive }) => (
+                    <PlusOutlined rotate={isActive ? 45 : 0} />
+                  )}
+                >
+                  <Panel
+                    header={
+                      <Typography variant="h6">{chapter.title}</Typography>
+                    }
+                    key="1"
+                  >
+                    <Typography variant="body2" color="textSecondary">
+                      {chapter.description}
+                    </Typography>
+                  </Panel>
+                </Collapse>
               </Card>
             </TimelineContent>
           </TimelineItem>

@@ -7,19 +7,20 @@ import { useNavigate } from "react-router-dom";
 
 const HomeSec7 = () => {
   const navigate = useNavigate();
+
   return (
-    <div className="HomeSec7 md:max-h-[70vh] secPad flex md:flex-row flex-col gap-5">
-      <div className="HomeSec7_left max-h-full flex-1 flex flex-col md:justify-between">
+    <div className="HomeSec7 h-full secPad flex md:flex-row flex-col gap-5">
+      <div className="HomeSec7_left md:gap-32 gap-5  flex-1 flex flex-col ">
         <h1>Our Courses</h1>
-        <div className="p-10">
+        <div className="max-w-[90%] mx-auto">
           <img src={logo} className="w-full" alt="Logo" />
         </div>
       </div>
 
-      <div className="HomeSec7_right overflow-scroll  flex flex-col gap-4 flex-1">
+      <div className="HomeSec7_right  flex flex-col gap-10 flex-1">
         {ourCoursesData.map((course, index) => (
-          <div key={index} className="course-card  flex flex-col gap-3">
-            <img src={course.image} alt={course.title} className="w-fit" />
+          <div key={index} className="course-card flex flex-col gap-3">
+            <img src={course.image} alt={course.title} className="w-full" />
             <div className="flex flex-col gap-5">
               <div>
                 <h3 className="font-bold">{course.title}</h3>

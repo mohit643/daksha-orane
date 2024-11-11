@@ -119,7 +119,10 @@ function Header() {
 
   return (
     <header className="header">
-      <div className="px-5 py-2 md:px-16 fixed z-30 w-full bg-white flex flex-row justify-between items-center">
+      <div
+        data-aos="fade-down"
+        className="px-5 py-2 md:px-16 fixed z-30 w-full bg-white flex flex-row justify-between items-center"
+      >
         <div className="logo">
           <img
             src={oraneImage}
@@ -129,7 +132,7 @@ function Header() {
           />
         </div>
 
-        <div className=" pt-2">
+        <div className="pt-2">
           <div className="countdown">
             <div className="countdown-item">
               <span> {countdown.days}</span> <p>Days</p>

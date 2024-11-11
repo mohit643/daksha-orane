@@ -4,24 +4,32 @@ import { SiComma } from "react-icons/si";
 
 const HomeSec11 = () => {
   return (
-    <div className="HomeSec11 secPad">
-      <h2 className="font-bold  text-center">Our Students’ Testimonials</h2>
+    <div className="HomeSec11 secPad mb-[5vh]">
+      <h2 className=" text-center">Our Students’ Testimonials</h2>
 
       <div className=" mt-10 grid md:grid-cols-3 grid-cols-1 gap-10 ">
         {homeSec11Data.map((data, index) => (
-          <div className="shadow-lg p-4 rounded-xl flex flex-col gap-2">
+          <div className="shadow-lg p-7 rounded-xl flex flex-col gap-5">
             <div className=" flex gap-0">
               <SiComma
-                style={{ marginRight: "-.5rem" }}
-                className=" text-blue-500 text-3xl"
+                style={{
+                  marginRight: "-.5rem",
+                  transform: "rotate(180deg) ",
+                }}
+                className="text-blue-500 text-3xl"
               />
-              <SiComma className=" text-blue-500 text-3xl" />
+              <SiComma
+                style={{
+                  transform: "rotate(180deg) ",
+                }}
+                className="text-blue-500 text-3xl"
+              />
             </div>
 
-            <p className="span text-justify">{data?.testimonial}</p>
+            <p className=" text-justify">{data?.testimonial}</p>
             <hr />
             <div className="flex gap-2 items-center">
-              <div className="bg-blue-500 p-1 w-10 rounded-full">
+              <div className="bg-black p-1 w-[8vh] rounded-full">
                 <img
                   src={data?.image}
                   className="rounded-full aspect-square"
@@ -29,7 +37,7 @@ const HomeSec11 = () => {
                 />
               </div>
               <div>
-                <p className="span font-bold">{data?.name}</p>
+                <p className="">{data?.name}</p>
                 <p className="span">{data?.designation}</p>
               </div>
             </div>

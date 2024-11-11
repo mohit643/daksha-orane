@@ -1,25 +1,44 @@
-import React from "react";
+import React, { useEffect } from "react";
 import logo from "./../../Image/logo.png";
 import { FaChalkboardTeacher, FaClock } from "react-icons/fa";
 import { Button } from "antd";
 import { ourCoursesData } from "../../pageData";
 import { useNavigate } from "react-router-dom";
+import AOS from "aos";
+import "aos/dist/aos.css"; // Ensure AOS CSS is imported
 
 const HomeSec7 = () => {
   const navigate = useNavigate();
 
+  useEffect(() => {
+    // Initialize AOS when the component mounts
+    AOS.init({
+      startEvent: "DOMContentLoaded",
+      offset: 300, // Set the offset to trigger the animation when the card is 300px into the viewport
+      delay: 100, // Delay before the animation starts
+      duration: 1000, // Animation duration
+      easing: "ease", // Easing for the animation
+      once: false, // Ensure the animation happens every time the card enters the viewport
+      mirror: false, // Disable reverse animation when the card goes out of view
+    });
+  }, []);
+
   return (
     <div className="HomeSec7 h-full secPad flex md:flex-row flex-col gap-5">
-      <div className="HomeSec7_left md:gap-32 gap-5  flex-1 flex flex-col ">
-        <h1>Our Courses</h1>
-        <div className="max-w-[90%] mx-auto">
+      <div className="HomeSec7_left md:gap-32 gap-5 flex-1 flex flex-col">
+        <h2>Our Courses</h2>
+        <div className="md:inline hidden max-w-[90%] mx-auto">
           <img src={logo} className="w-full" alt="Logo" />
         </div>
       </div>
 
-      <div className="HomeSec7_right  flex flex-col gap-10 flex-1">
+      <div className="HomeSec7_right flex flex-col gap-10 flex-1">
         {ourCoursesData.map((course, index) => (
-          <div key={index} className="course-card flex flex-col gap-3">
+          <div
+            key={index}
+            data-aos="zoom-in-left"
+            className="course-card flex flex-col gap-3"
+          >
             <img src={course.image} alt={course.title} className="w-full" />
             <div className="flex flex-col gap-5">
               <div>

@@ -15,6 +15,9 @@ import CoursePageSignUpForm from "../components/CoursesPage/CoursePageSignUpForm
 import ClientsLogos from "../components/ClientsLogos";
 import FAQ from "../components/FAQ";
 import CoursePageCurriculum from "../components/CoursesPage/CoursePageCurriculum";
+import CoursePageMentors from "../components/CoursesPage/CoursePageMentors";
+import CoursePageVideoSection from "../components/CoursesPage/CoursePageVideoSection";
+import vidUrl from "../Image/video.mp4";
 
 const Sales = () => {
   const CoursePageHeroSecData = {
@@ -70,21 +73,6 @@ const Sales = () => {
       },
     ],
   };
-
-  const trainersData = [
-    {
-      image: mentor1,
-      title: "Hello there, I am Anuj Patel!",
-      description:
-        "As an SAP SD expert, I provide in-depth, hands-on training, focusing on real-world sales and distribution scenarios and preparing you for high-demand roles.",
-    },
-    {
-      image: mentor2,
-      title: "Hello there, I am Meera Singh",
-      description:
-        "With years of experience in SAP BRIM consulting, I guide learners through hands-on training in BRIM, emphasizing the complex billing and revenue cycles. ",
-    },
-  ];
 
   const showCertificationData = {
     description:
@@ -249,10 +237,54 @@ const Sales = () => {
     },
   ];
 
+  const trainersData = [
+    {
+      image: mentor1,
+      title: "Vijay Singh",
+      description:
+        "SAP SAC and Data Warehouse Expert (8+ years of experience).",
+    },
+    {
+      image: mentor2,
+      title: "Abhinav Jain",
+      description:
+        "CTO and Product Owner at Orane Consulting (12+ years of experience).",
+    },
+    {
+      image: mentor1,
+      title: "Vijay Singh",
+      description:
+        "SAP SAC and Data Warehouse Expert (8+ years of experience).",
+    },
+    {
+      image: mentor2,
+      title: "Abhinav Jain",
+      description:
+        "CTO and Product Owner at Orane Consulting (12+ years of experience).",
+    },
+  ];
+
+  const mentorsData = [
+    {
+      mentorImage: mentor1,
+      mentorName: "Rohit",
+      mentorBio:
+        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+    },
+    {
+      mentorImage: mentor2,
+      mentorName: "Manish Kumar",
+      mentorBio:
+        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+    },
+  ];
+
   return (
     <div className="">
       <CoursePageHeroSec CoursePageHeroSecData={CoursePageHeroSecData} />
+      <CoursePageVideoSection vidUrl={vidUrl} />
       <CoursePageFeatuesSec featuresData={featuresData} />
+      <CoursePageMentors mentorsData={mentorsData} />
       <CoursePageMeetTrainers trainersData={trainersData} />
       <CoursePageCurriculum chapters={chapters} />
       <CoursePageCertification showCertificationData={showCertificationData} />

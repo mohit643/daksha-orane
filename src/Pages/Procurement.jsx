@@ -16,6 +16,9 @@ import CoursePageSignUpForm from "../components/CoursesPage/CoursePageSignUpForm
 import ClientsLogos from "../components/ClientsLogos";
 import FAQ from "../components/FAQ";
 import CoursePageCurriculum from "../components/CoursesPage/CoursePageCurriculum";
+import CoursePageMentors from "../components/CoursesPage/CoursePageMentors";
+import CoursePageVideoSection from "../components/CoursesPage/CoursePageVideoSection";
+import vidUrl from "../Image/video.mp4";
 
 const Procurement = () => {
   const CoursePageHeroSecData = {
@@ -71,21 +74,6 @@ const Procurement = () => {
       },
     ],
   };
-
-  const trainersData = [
-    {
-      image: mentor1,
-      title: "Hello there, I am Amit Gupta!",
-      description:
-        "As an SAP MM & Ariba specialist with extensive industry experience, I emphasize real-world applications of SAP, preparing you to handle complex supply chain challenges.",
-    },
-    {
-      image: mentor2,
-      title: "Hello there, I am Sneha Kapoor",
-      description:
-        "With years of SAP Ariba consulting experience, my focus is on hands-on, scenario-based training to ensure readiness for practical supply chain and procurement roles.",
-    },
-  ];
 
   const showCertificationData = {
     description:
@@ -237,10 +225,53 @@ const Procurement = () => {
     },
   ];
 
+  const trainersData = [
+    {
+      image: mentor1,
+      title: "Vijay Singh",
+      description:
+        "SAP SAC and Data Warehouse Expert (8+ years of experience).",
+    },
+    {
+      image: mentor2,
+      title: "Abhinav Jain",
+      description:
+        "CTO and Product Owner at Orane Consulting (12+ years of experience).",
+    },
+    {
+      image: mentor1,
+      title: "Vijay Singh",
+      description:
+        "SAP SAC and Data Warehouse Expert (8+ years of experience).",
+    },
+    {
+      image: mentor2,
+      title: "Abhinav Jain",
+      description:
+        "CTO and Product Owner at Orane Consulting (12+ years of experience).",
+    },
+  ];
+
+  const mentorsData = [
+    {
+      mentorImage: mentor1,
+      mentorName: "Rohit",
+      mentorBio:
+        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+    },
+    {
+      mentorImage: mentor2,
+      mentorName: "Manish Kumar",
+      mentorBio:
+        "As an SAP FICO consultant with real-time experience, I provide online training with hands-on scenarios and documentation. In today's competitive market, it's important to choose the right institute or online class for your career advancement. Many promise a lot but fail to deliver on their commitments, leaving you unprepared for real-world scenarios and interviews.",
+    },
+  ];
   return (
     <div className="">
       <CoursePageHeroSec CoursePageHeroSecData={CoursePageHeroSecData} />
+      <CoursePageVideoSection vidUrl={vidUrl} />
       <CoursePageFeatuesSec featuresData={featuresData} />
+      <CoursePageMentors mentorsData={mentorsData} />
       <CoursePageMeetTrainers trainersData={trainersData} />
       <CoursePageCurriculum chapters={chapters} />
       <CoursePageCertification showCertificationData={showCertificationData} />

@@ -22,9 +22,7 @@ export default function CoursePageCurriculum({ chapters }) {
       className="secPad CoursePageCurriculum "
     >
       <div style={{ display: "flex", justifyContent: "center" }}>
-        <h2 className="text-center font-bold mb-10 text-white ">
-          Course Curriculum
-        </h2>
+        <h2 className="text-center  mb-10 text-white ">Course Curriculum</h2>
       </div>
       <Timeline
         sx={{

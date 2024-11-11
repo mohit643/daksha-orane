@@ -13,7 +13,7 @@ const HomeSec2 = () => {
       <Marquee>
         {data.map((item) => (
           <div className="mx-10 flex items-center gap-2">
-            <CheckCircleOutlined className=" text-blue-500  " />
+            <CheckCircleOutlined className=" text-lg text-blue-500  " />
 
             <p>{item}</p>
           </div>

@@ -4,29 +4,38 @@
 
 body {
   font-family: "Lexend Deca", sans-serif;
+  font-weight: 400;
 }
 
 h1 {
-  font-size: 3.5rem !important;
+  font-size: 4vw !important;
 }
 
 h2 {
-  font-size: 2rem !important;
+  font-size: 2vw !important;
 }
 
 h3 {
-  font-size: 1.5rem !important;
+  font-size: 1.5vw !important;
 }
 
 p,
 li {
-  font-size: 0.9rem !important;
+  font-size: 1vw !important;
   margin: 0% !important;
   padding: 0% !important;
 }
 
 .secPad {
-  padding: 3rem 4rem;
+  padding: 5rem 6rem;
+}
+
+.blueColor {
+  color: #3e52ef;
+}
+
+.yellowColor {
+  color: #ffd05a !important;
 }
 
 .countdown {
@@ -71,8 +80,8 @@ li {
 }
 
 .homeSection2_marquee {
-  border: 1px solid #777070;
-  padding: 2rem;
+  /* border: 1px solid #777070; */
+  padding: 4rem 2rem;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -95,16 +104,13 @@ li {
 .ant-form-item {
   margin-bottom: 0px !important;
 }
-.HomeSec3_right span {
-  font-size: x-small !important;
-}
 
 .span {
   font-size: 0.7rem !important;
 }
 
 .HomeSec4 .icon {
-  font-size: 2rem;
+  font-size: 8vh;
 }
 
 .HomeSec4 {
@@ -113,8 +119,14 @@ li {
 
 .homeSec3Data_box {
   border: 1px solid #e6e7e7;
-  border-top-left-radius: 30px;
-  border-bottom-right-radius: 30px;
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+.homeSec3Data_box_next {
+  border: 1px solid #e6e7e7;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
 }
 
 .HomeSec5_points {
@@ -143,11 +155,12 @@ li {
 }
 
 .ant-table-cell {
-  padding: 0.5rem !important;
+  padding: 0.5rem 1.5rem !important;
+  font-size: 2vh !important;
 }
 
 .ant-table-thead .ant-table-cell {
-  font-size: larger;
+  font-size: 2vh !important;
   background-color: white !important;
 }
 
@@ -155,7 +168,7 @@ li {
   white-space: nowrap;
 }
 .ant-table-tbody tr td {
-  font-size: 12px;
+  font-size: 2vh !important;
 }
 
 .vertical-timeline--two-columns .vertical-timeline-element-icon {
@@ -173,13 +186,22 @@ li {
   padding-top: 0 !important;
 }
 .Container {
-  min-height: 135px !important;
+  min-height: 100px !important;
   gap: 80px !important;
 }
 
 .CoursePageCurriculum .ant-collapse-header {
   align-items: center !important;
   flex-direction: row-reverse !important;
+}
+
+.ant-collapse-header {
+  flex-direction: row-reverse !important;
+  align-items: center !important;
+}
+
+.ant-collapse-header-text {
+  font-size: 1.3vw !important;
 }
 
 @media (max-width: 1024px) {
@@ -230,12 +252,20 @@ li {
 
 @media (max-width: 1023px) {
   h1 {
-    font-size: 2rem !important;
+    font-size: 10vw !important;
     text-wrap: wrap !important;
   }
 
   h2 {
-    font-size: 1rem !important;
+    font-size: 7vw !important;
+  }
+
+  h3 {
+    font-size: 5vw !important;
+  }
+
+  p {
+    font-size: 4vw !important;
   }
 
   h6 {
@@ -263,13 +293,6 @@ li {
     padding: 0.5rem !important;
   }
 
-  h3 {
-    font-size: 0.9rem !important;
-  }
-
-  p {
-    font-size: small !important;
-  }
   .secPad {
     padding: 1rem;
   }
@@ -280,7 +303,7 @@ li {
   }
 
   .dateTimeLP {
-    font-size: 0.8rem !important;
+    font-size: 0.9rem !important;
   }
 
   .countdown-item p {

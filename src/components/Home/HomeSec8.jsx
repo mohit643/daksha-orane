@@ -18,11 +18,11 @@ const HomeSec8 = () => {
         <div>
           <h2
             style={{
-              color: "white",
-              padding: "0 4rem",
+              color: "#fffcef",
+
               marginBottom: "3rem",
             }}
-            className="text-center font-bold "
+            className="text-center md:py-20 py-5  "
           >
             We guide you every step of the way, from learning to landing your
             dream job
@@ -32,10 +32,10 @@ const HomeSec8 = () => {
       <VerticalTimeline>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
-          contentStyle={{ background: "white", color: "black" }}
+          contentStyle={{ background: "#fffcef", color: "black" }}
           contentArrowStyle={{ borderRight: "21px solid  white" }}
           date="2011 - present"
-          iconStyle={{ background: "white", color: "black" }}
+          iconStyle={{ background: "#fffcef", color: "black" }}
           icon={<FaRegUserCircle size={100} />}
         >
           <img
@@ -48,10 +48,10 @@ const HomeSec8 = () => {
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
-          contentStyle={{ background: "white", color: "black" }}
+          contentStyle={{ background: "#fffcef", color: "black" }}
           contentArrowStyle={{ borderRight: "21px solid  white" }}
           date="2011 - present"
-          iconStyle={{ background: "white", color: "black" }}
+          iconStyle={{ background: "#fffcef", color: "black" }}
           icon={<FaRegUserCircle />}
         >
           <img
@@ -64,10 +64,10 @@ const HomeSec8 = () => {
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
-          contentStyle={{ background: "white", color: "black" }}
+          contentStyle={{ background: "#fffcef", color: "black" }}
           contentArrowStyle={{ borderRight: "21px solid  white" }}
           date="2011 - present"
-          iconStyle={{ background: "white", color: "black" }}
+          iconStyle={{ background: "#fffcef", color: "black" }}
           icon={<FaRegUserCircle />}
         >
           <img
@@ -80,10 +80,10 @@ const HomeSec8 = () => {
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
-          contentStyle={{ background: "white", color: "black" }}
+          contentStyle={{ background: "#fffcef", color: "black" }}
           contentArrowStyle={{ borderRight: "21px solid  white" }}
           date="2011 - present"
-          iconStyle={{ background: "white", color: "black" }}
+          iconStyle={{ background: "#fffcef", color: "black" }}
           icon={<FaRegUserCircle size={100} />}
         >
           <img
@@ -96,10 +96,10 @@ const HomeSec8 = () => {
         </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work"
-          contentStyle={{ background: "white", color: "black" }}
+          contentStyle={{ background: "#fffcef", color: "black" }}
           contentArrowStyle={{ borderRight: "21px solid  white" }}
           date="2011 - present"
-          iconStyle={{ background: "white", color: "black" }}
+          iconStyle={{ background: "#fffcef", color: "black" }}
           icon={<FaRegUserCircle />}
         >
           <img

@@ -17,7 +17,8 @@ const HomeSec9 = () => {
       key: "daksh",
       render: (text) => (
         <div className="flex items-center gap-2">
-          <CheckCircleOutlined className="text-green-500" /> <p>{text}</p>
+          <CheckCircleOutlined className="text-green-500 text-lg" />{" "}
+          <p>{text}</p>
         </div>
       ),
     },
@@ -27,7 +28,7 @@ const HomeSec9 = () => {
       key: "other",
       render: (text) => (
         <div className="flex items-center gap-2">
-          <RxCrossCircled className="text-red-500" /> <p>{text}</p>
+          <RxCrossCircled className="text-red-500 text-lg" /> <p>{text}</p>
         </div>
       ),
     },
@@ -35,7 +36,7 @@ const HomeSec9 = () => {
 
   return (
     <div className="HomeSec9 HomeSec7 secPad">
-      <h2 className="mb-5 font-bold  text-center">
+      <h2 className="md:mb-10 mb-5">
         Why Choose Daksha for Your SAP Training?
       </h2>
       <Table

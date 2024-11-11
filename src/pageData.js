@@ -62,18 +62,18 @@ export const homeSec3Data = [
 
 export const homeSec5Data = [
   {
-    icon: <PiGraduationCapDuotone className="  text-3xl mx-auto " />,
+    icon: <PiGraduationCapDuotone className="  text-4xl mx-auto " />,
     title: "Fresh Graduates",
     text: "Looking to enter the high-growth SAP industry with in-demand skills.",
   },
   {
-    icon: <HiOutlineBriefcase className="  text-3xl mx-auto " />,
+    icon: <HiOutlineBriefcase className="  text-4xl mx-auto " />,
     title: "Working Professionals",
     text: "Wanting to upskill and transition into SAP roles.",
   },
 
   {
-    icon: <HiOutlineUserGroup className=" text-3xl mx-auto " />,
+    icon: <HiOutlineUserGroup className=" text-4xl mx-auto " />,
     title: "Tech Enthusiasts",
     text: "Eager to specialize in enterprise resource planning and human capital management solutions.",
   },
@@ -133,6 +133,7 @@ export const homeSec10Data = [
     name: "Vijay Singh",
     designation: "SAP SAC and Data Warehouse Expert (8+ years of experience).",
   },
+
   {
     image: mentor2,
     name: "Abhinav Jain",
@@ -201,30 +202,88 @@ export const HomeSec12Data = [
 export const HomeSec13DataFaq = [
   {
     question: "What are the key features of your SAP training programs?",
+    answer: {
+      introduction:
+        "Our comprehensive SAP programs focus on hands-on learning, expert mentorship, and real-world application. The key features of our foundational and advanced modules include:",
+      features: [
+        "Practical assignments and case studies",
+        "Paid mentorship with industry professionals",
+        "Real-world project simulations",
+        "Certification upon course completion",
+        "Assistance with resume building, interview preparation, and job placement",
+      ],
+    },
   },
   {
     question:
       "What are the eligibility criteria for enrolling in your SAP courses in Noida?",
+    answer: {
+      introduction:
+        "The eligibility criteria for our SAP training courses are:",
+      features: [
+        "FICO + Advanced: Ideal for B.Com, MBA (Finance), and CA professionals looking to specialize in SAP Finance.",
+        "SuccessFactors (SF): Suitable for HR professionals or freshers with a background in management studies",
+        "MM + Ariba: Designed for procurement and supply chain professionals.",
+        "SD + BRIM: Best for sales and billing experts looking to move into SAP Sales & Distribution.",
+      ],
+    },
   },
   {
     question:
       "What learning methods do you use for your SAP training in Noida?",
+    answer: {
+      introduction:
+        "We offer online learning and hybrid classroom sessions to ensure flexible and comprehensive learning. You will receive:",
+      features: [
+        "Hands-on assignments with sandbox access to SAP environments",
+        "Paid mentorship with experienced SAP consultants",
+        "Regular webinars and workshops to reinforce key concepts",
+      ],
+    },
   },
   {
     question: "Why should I join your SAP course in Noida?",
+    answer: {
+      introduction:
+        "Joining our SAP course in Noida will give you the opportunity to upskill and ensure success in your SAP career. You will receive professional mentorship, support from a dedicated placement cell, and the chance to work on real-world projects.",
+      features: [],
+    },
   },
   {
     question: "Do you facilitate internships and real-world projects?",
+    answer: {
+      introduction:
+        "Yes! Internships and real-world case studies are integrated into each course. We offer opportunities to participate in internships with SAP partner companies to gain hands-on experience.",
+      features: [],
+    },
   },
   {
     question: "Is there a placement assistance?",
+    answer: {
+      introduction:
+        "Yes, our SAP training institute in Noida offers assured job assistance and internship opportunities as part of the program.",
+      features: [],
+    },
   },
   {
     question: "Do you offer online courses?",
+    answer: {
+      introduction:
+        "Yes, all our SAP training courses are available in both online and hybrid formats for flexible learning.",
+      features: [],
+    },
   },
   {
     question:
       "What kind of support will I receive during and after the course?",
+    answer: {
+      introduction: "We provide:",
+      features: [
+        "Professional mentors for personalized guidance",
+        "Career support, including job search strategies and interview preparation",
+        "Ongoing access to course materials and post-program resources",
+      ],
+    },
   },
 ];
 

@@ -188,7 +188,7 @@ function Header() {
             </div>
 
             <Button
-              className="md:inline hidden text-lg py-3 h-full rounded-xl"
+              className="md:inline hidden text-lg py-2 h-full rounded-xl font-bold"
               type="primary"
               onClick={() => setOpenModal(!openModal)}
             >

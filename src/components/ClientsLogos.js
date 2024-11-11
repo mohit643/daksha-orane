@@ -12,14 +12,14 @@ const ClientsLogos = () => {
   const logosFirstHalf = logos.slice(0, midIndex);
 
   return (
-    <div className="homeSection2 secPad">
+    <div className="homeSection2 secPad md:py-[15vh]">
       <div className="flex flex-col text-center">
-        <h2 className="font-bold ">Our Esteemed Industry Partners</h2>
+        <h2 className=" ">Our Esteemed Industry Partners</h2>
         <h3>
           Opening Doors to Internships, Placements, and Real-World Experience.
         </h3>
       </div>
-      <div className="homeSection2_marquee">
+      <div className="homeSection2_marquee shadow-2xl">
         <Marquee direction="right" gradient={false} speed={100}>
           {logosFirstHalf.map((logo, index) => (
             <img

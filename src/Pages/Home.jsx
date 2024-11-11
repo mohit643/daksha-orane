@@ -1,61 +1,61 @@
-import React from "react";
+import React, { Suspense } from "react";
 import HomeSec1 from "../components/Home/HomeSec1";
 import HomeSec2 from "../components/Home/HomeSec2";
-import HomeSec3 from "../components/Home/HomeSec3";
-import HomeSec4 from "../components/Home/HomeSec4";
-import HomeSec5 from "../components/Home/HomeSec5";
-// import HomeSec6 from "../components/Home/HomeSec6";
-import HomeSec7 from "../components/Home/HomeSec7";
-import HomeSec9 from "../components/Home/HomeSec9";
-import HomeSec10 from "../components/Home/HomeSec10";
-import HomeSec11 from "../components/Home/HomeSec11";
-import HomeSec12 from "../components/Home/HomeSec12";
-// import HomeSec13 from "../components/Home/HomeSec13";
-import HomeSec8 from "../components/Home/HomeSec8";
 import ClientsLogos from "../components/ClientsLogos";
 import FAQ from "../components/FAQ";
 
+// Lazy load sections that appear later on the page
+const HomeSec3 = React.lazy(() => import("../components/Home/HomeSec3"));
+const HomeSec4 = React.lazy(() => import("../components/Home/HomeSec4"));
+const HomeSec5 = React.lazy(() => import("../components/Home/HomeSec5"));
+const HomeSec7 = React.lazy(() => import("../components/Home/HomeSec7"));
+const HomeSec8 = React.lazy(() => import("../components/Home/HomeSec8"));
+const HomeSec9 = React.lazy(() => import("../components/Home/HomeSec9"));
+const HomeSec10 = React.lazy(() => import("../components/Home/HomeSec10"));
+const HomeSec11 = React.lazy(() => import("../components/Home/HomeSec11"));
+const HomeSec12 = React.lazy(() => import("../components/Home/HomeSec12"));
+
 const Home = () => {
   return (
-    <div className="">
+    <div>
       {/* How to Break Into SAP! */}
       <HomeSec1 />
       <HomeSec2 />
 
-      {/* Daksha is your gateway to a thriving career in SAP. */}
-      <HomeSec3 />
+      <Suspense fallback={<div>Loading...</div>}>
+        {/* Daksha is your gateway to a thriving career in SAP. */}
+        <HomeSec3 />
 
-      {/* What You Get */}
-      <HomeSec4 />
+        {/* What You Get */}
+        <HomeSec4 />
 
-      {/* Who Should Apply? */}
-      <HomeSec5 />
+        {/* Who Should Apply? */}
+        <HomeSec5 />
 
-      {/* Upskill you Career & Work with brands like​ */}
-      {/* <HomeSec6 /> */}
-      <ClientsLogos />
+        {/* Upskill your Career & Work with brands like */}
+        <ClientsLogos />
 
-      {/* Our Courses */}
-      <HomeSec7 />
+        {/* Our Courses */}
+        <HomeSec7 />
 
-      {/* We guide you every step of the way, from */}
-      <HomeSec8 />
+        {/* We guide you every step of the way, from */}
+        <HomeSec8 />
 
-      {/* Why Choose Daksha for Your SAP Training? */}
-      <HomeSec9 />
+        {/* Why Choose Daksha for Your SAP Training? */}
+        <HomeSec9 />
 
-      {/* Meet Our Mentors */}
-      <HomeSec10 />
+        {/* Meet Our Mentors */}
+        <HomeSec10 />
 
-      {/* Our Students’ Testimonials */}
-      <HomeSec11 />
+        {/* Our Students’ Testimonials */}
+        <HomeSec11 />
 
-      {/* Upskill with the Right Learning */}
-      <HomeSec12 />
+        {/* Upskill with the Right Learning */}
+        <HomeSec12 />
 
-      {/* FAQ */}
-      {/* <HomeSec13 /> */}
-      <FAQ />
+        {/* FAQ */}
+        <FAQ />
+      </Suspense>
     </div>
   );
 };

@@ -1,27 +1,12 @@
-import React, { useEffect } from "react";
+import React from "react";
 import logo from "./../../Image/logo.png";
 import { FaChalkboardTeacher, FaClock } from "react-icons/fa";
 import { Button } from "antd";
 import { ourCoursesData } from "../../pageData";
 import { useNavigate } from "react-router-dom";
-import AOS from "aos";
-import "aos/dist/aos.css"; // Ensure AOS CSS is imported
 
 const HomeSec7 = () => {
   const navigate = useNavigate();
-
-  useEffect(() => {
-    // Initialize AOS when the component mounts
-    AOS.init({
-      startEvent: "DOMContentLoaded",
-      offset: 300, // Set the offset to trigger the animation when the card is 300px into the viewport
-      delay: 100, // Delay before the animation starts
-      duration: 1000, // Animation duration
-      easing: "ease", // Easing for the animation
-      once: false, // Ensure the animation happens every time the card enters the viewport
-      mirror: false, // Disable reverse animation when the card goes out of view
-    });
-  }, []);
 
   return (
     <div className="HomeSec7 h-full secPad flex md:flex-row flex-col gap-5">

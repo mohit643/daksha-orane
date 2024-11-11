@@ -57,10 +57,10 @@ const HomeSec1 = () => {
         </div>
         <Button
           onClick={() => setOpenModal(!openModal)}
-          className="w-fit mx-auto md:mx-0"
+          className="w-fit mx-auto md:mx-0 h-full py-3 px-6"
           type="default"
         >
-          Register for Webinar
+          Register for Webinar →
         </Button>
       </div>
 

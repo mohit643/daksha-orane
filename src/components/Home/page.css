@@ -1,0 +1,33 @@
+.main {
+  position: relative;
+  margin-top: 50vh;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-top: 20vh;
+    padding: 10px;
+  }
+}
+
+.sticky-image {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sticky-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .sticky-image img {
+    height: auto;
+    max-height: 50vh;
+  }
+}

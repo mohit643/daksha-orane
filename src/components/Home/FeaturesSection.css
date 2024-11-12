@@ -1,0 +1,44 @@
+.Keyfeatures-section {
+  background-color: #d9d9d9;
+  /* background-image: url("/public/Vector22.png"); */
+  padding: 40px;
+  text-align: center;
+}
+
+.features-heading {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #0033cc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+@media (max-width: 1200px) {
+  .features-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.features-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.features-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}

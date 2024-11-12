@@ -3,6 +3,7 @@ import HomeSec1 from "../components/Home/HomeSec1";
 import HomeSec2 from "../components/Home/HomeSec2";
 import ClientsLogos from "../components/ClientsLogos";
 import FAQ from "../components/FAQ";
+import KeyFeatures from "../components/Home/KeyFeatures";
 
 // Lazy load sections that appear later on the page
 const HomeSec3 = React.lazy(() => import("../components/Home/HomeSec3"));
@@ -21,7 +22,7 @@ const Home = () => {
       {/* How to Break Into SAP! */}
       <HomeSec1 />
       <HomeSec2 />
-
+      <KeyFeatures />
       <Suspense fallback={<div>Loading...</div>}>
         {/* Daksha is your gateway to a thriving career in SAP. */}
         <HomeSec3 />

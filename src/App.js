@@ -50,7 +50,8 @@ function App() {
   }, []);
 
   return (
-    <div className="App overflow-x-hidden min-h-screen">
+    // <div className="App overflow-x-hidden min-h-screen">
+    <div>
       {isLoading ? (
         <div className="flex items-center justify-center min-h-screen">
           <img src={loadingGif} alt="Loading..." />
